@@ -1,0 +1,44 @@
+name: Daily Direct Career Portals Sync
+
+on:
+  schedule:
+    # Runs daily at 06:45 UTC
+    - cron: "45 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-awesome-direct-career-portals-update
+  cancel-in-progress: false
+
+jobs:
+  update-portals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch 500+ live verified direct career portals from Tivrin
+        run: node scripts/update_portals.mjs
+
+      - name: Commit and push updated directory
+        run: |
+          git config user.name "tivrin-bot"
+          git config user.email "team@tivrin.com"
+          if git diff --quiet README.md data/portals.json data/portals.csv; then
+            echo "No portal changes detected."
+            exit 0
+          fi
+          COUNT=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("data/portals.json","utf8")).total_portals)')
+          DATE_UTC=$(date -u +"%Y-%m-%d")
+          git add README.md data/portals.json data/portals.csv
+          git commit -m "chore: refresh ${COUNT} verified direct employer career portals (${DATE_UTC})"
+          git push
