@@ -14,7 +14,7 @@ global-remote,Hevo Data,Lever,https://jobs.lever.co/hevodata,41,Yes,"Bengaluru, 
 global-remote,Energy Exemplar,Greenhouse,https://boards.greenhouse.io/energyexemplarllc,34,Direct,"Pune, Bengaluru · Remote",https://tivrin.com/companies/energy-exemplar-436
 global-remote,GitLab,Greenhouse,https://boards.greenhouse.io/gitlab,30,Direct,Bengaluru · Remote,https://tivrin.com/companies/gitlab-429
 global-remote,Fivetran,Greenhouse,https://boards.greenhouse.io/fivetran,26,Direct,Bengaluru · Remote,https://tivrin.com/companies/fivetran-441
-global-remote,Bjak,Ashby,https://jobs.ashbyhq.com/bjakcareer,24,Direct,"frontend & mobile, product manage… · Remote",https://tivrin.com/companies/bjak-2286
+global-remote,Bjak,Ashby,https://jobs.ashbyhq.com/bjakcareer,24,Direct,Global / Multi-Hub · Remote,https://tivrin.com/companies/bjak-2286
 global-remote,Supabase,Ashby,https://jobs.ashbyhq.com/supabase,15,Direct,"Amber, Bay · Remote",https://tivrin.com/companies/supabase-36414
 global-remote,Snowflake,Ashby,https://jobs.ashbyhq.com/snowflake,14,Direct,"Pune, Bengaluru",https://tivrin.com/companies/snowflake-2350
 global-remote,OpenAI,Ashby,https://jobs.ashbyhq.com/openai,13,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/openai-2382
@@ -22,7 +22,6 @@ global-remote,UptimeAI,Ashby,https://jobs.ashbyhq.com/uptimeai,13,Direct,Bengalu
 global-remote,WIZ,Greenhouse,https://boards.greenhouse.io/wizinc,11,Direct,"Mumbai, Bengaluru · Remote",https://tivrin.com/companies/wiz-inc-606
 global-remote,Amtech Software,Greenhouse,https://boards.greenhouse.io/amtechsoftware,9,Direct,Bengaluru · Remote,https://tivrin.com/companies/amtech-software-549
 global-remote,Aptura,Ashby,https://jobs.ashbyhq.com/aptura,5,Direct,Global / Multi-Hub · Remote,https://tivrin.com/companies/aptura-2391
-global-remote,UiPath Workday Sandbox,Ashby,https://jobs.ashbyhq.com/demo.uipath.com,4,Direct,"Bengaluru, Pune",https://tivrin.com/companies/uipath-workday-sandbox-30845
 global-remote,LaunchDarkly,Greenhouse,https://boards.greenhouse.io/launchdarkly,4,Direct,Bengaluru · Remote,https://tivrin.com/companies/launchdarkly-728
 global-remote,Lighthouse,Greenhouse,https://boards.greenhouse.io/lighthouse,4,Direct,"Bengaluru, Delhi · Remote",https://tivrin.com/companies/lighthouse-1083
 global-remote,Applied Intuition,Ashby,https://jobs.ashbyhq.com/applied,3,Direct,Bengaluru,https://tivrin.com/companies/applied-intuition-2477
@@ -53,6 +52,11 @@ gulf-gcc,Tipse,Workday,https://internationalschools.wd3.myworkdayjobs.com,50,Dir
 gulf-gcc,Edwards Lifesciences,Workday,https://edwards.wd5.myworkdayjobs.com,42,Direct,"Pune, Mumbai",https://tivrin.com/companies/edwards-lifesciences-660
 gulf-gcc,Qatar Airways,Custom Portal,https://careers.qatarairways.com,33,Direct,"Ahmedabad, Delhi",https://tivrin.com/companies/qatar-airways-28451
 gulf-gcc,Wood,Oracle / Taleo,https://ehif.fa.em2.oraclecloud.com,27,Direct,"Chennai, Kolkata",https://tivrin.com/companies/wood-34029
+gulf-gcc,IND - Smith & Nephew Healthcare,Workday,https://smithnephew.wd5.myworkdayjobs.com,22,Direct,"Pune, Hyderabad",https://tivrin.com/companies/ind-smith-and-nephew-healthcare-775
+gulf-gcc,Four Seasons Hotels,Custom Portal,https://careers.fourseasons.com,8,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/four-seasons-hotels-34664
+gulf-gcc,QBE,Custom Portal,https://careers.qbe.com,7,Direct,"Delhi, Mumbai",https://tivrin.com/companies/qbe-28967
+gulf-gcc,DSV,Custom Portal,https://jobs.dsv.com,6,Direct,Noida,https://tivrin.com/companies/dsv-28960
+gulf-gcc,Recorded Future,Greenhouse,https://boards.greenhouse.io/recordedfuture,4,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/recorded-future-967
 global-ats,Accenture,Workday,https://accenture.wd103.myworkdayjobs.com,2154,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/accenture-53
 global-ats,Amazon,Custom Portal,https://www.amazon.jobs,2083,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/amazon-28778
 global-ats,HPE,Workday,https://hpe.wd5.myworkdayjobs.com,1818,Direct,"Bengaluru, Chennai",https://tivrin.com/companies/hpe-384
@@ -555,7 +559,3 @@ enterprise-apac,Meera Enterprises,Custom Portal,https://www.meerajobs.in,61,Yes,
 enterprise-apac,Encalm Hospitality,Custom Portal,https://encalm.zohorecruit.in,60,Direct,"Delhi, Goa",https://tivrin.com/companies/encalm-hospitality-36774
 enterprise-apac,Sperton Global AS,Custom Portal,https://career.sperton.com,59,Yes,"Navi Mumbai, Mumbai",https://tivrin.com/companies/sperton-global-as-21153
 enterprise-apac,Personnel Search Services Group,Custom Portal,https://careers.pssglobal.group,59,Direct,"Mumbai, Pune",https://tivrin.com/companies/personnel-search-services-group-35000
-enterprise-apac,Keysight Technologies,Enterprise ATS,https://keysight.jibeapply.com,58,Direct,"Gurugram, Bengaluru",https://tivrin.com/companies/keysight-technologies-31131
-enterprise-apac,Dana Incorporated,Custom Portal,https://jobs.dana.com,58,Direct,"Pune, Chakan",https://tivrin.com/companies/dana-incorporated-33674
-enterprise-apac,Yrgcare,Custom Portal,https://yrgcare.zohorecruit.in,58,Direct,"Chennai, Pune",https://tivrin.com/companies/yrgcare-33798
-enterprise-apac,Satincorp,Custom Portal,https://satincorp.zohorecruit.in,57,Yes,"Bengaluru, Pune",https://tivrin.com/companies/satincorp-20406

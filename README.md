@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and India/APAC employers' direct career portals** (**Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS & official corporate career sites**) representing **215,890+ live open roles** — synced directly from [**Tivrin**](https://tivrin.com/go/github) (**600,000+ open opportunities across 33,000+ employers**).
+Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and India/APAC employers' direct career portals** (**Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS & official corporate career sites**) representing **215,702+ live open roles** — synced directly from [**Tivrin**](https://tivrin.com/go/github) (**600,000+ open opportunities across 33,000+ employers**).
 
 <p>
   <a href="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml"><img src="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml/badge.svg" alt="Daily Career Portals Sync" /></a>
@@ -23,8 +23,8 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 
 <p>
   <img src="https://img.shields.io/badge/Verified_Direct_Portals-560-16a34a?style=flat-square" alt="Verified Direct Portals" />
-  <img src="https://img.shields.io/badge/Live_Open_Roles-215,890+-2563eb?style=flat-square" alt="Live Open Roles" />
-  <img src="https://img.shields.io/badge/Stated_Pay_Employers-54-7c3aed?style=flat-square" alt="Stated Pay Employers" />
+  <img src="https://img.shields.io/badge/Live_Open_Roles-215,702+-2563eb?style=flat-square" alt="Live Open Roles" />
+  <img src="https://img.shields.io/badge/Stated_Pay_Employers-53-7c3aed?style=flat-square" alt="Stated Pay Employers" />
   <img src="https://img.shields.io/badge/Updates-Daily_at_06:45_UTC-111111?style=flat-square" alt="Daily Sync" />
 </p>
 
@@ -36,31 +36,31 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 
 ## Live Directory Summary
 
-- **Last synced:** `Fri, 04 Dec 2026 12:18:44 UTC`
-- **Verified direct career portals:** **560** employers (**54** with employer-stated pay ranges visible)
-- **Live open roles across listed portals:** **215,890+**
+- **Last synced:** `Fri, 04 Dec 2026 12:23:11 UTC`
+- **Verified direct career portals:** **560** employers (**53** with employer-stated pay ranges visible)
+- **Live open roles across listed portals:** **215,702+**
 - **Machine-readable open exports:** [`data/portals.json`](data/portals.json) · [`data/portals.csv`](data/portals.csv)
 
 ### Coverage by Category
 
 | Directory Section | Verified Portals | Live Open Roles |
 | :--- | :---: | :---: |
-| [Global Remote, AI & Modern ATS Direct Portals (Greenhouse, Lever & Ashby)](#global-remote-ai--modern-ats-direct-portals-greenhouse-lever--ashby) | **39** | **2,601** |
-| [UAE, Saudi Arabia & Gulf (GCC) Direct Career Portals](#uae-saudi-arabia--gulf-gcc-direct-career-portals) | **15** | **7,820** |
+| [Global Remote, AI & Modern ATS Direct Portals (Greenhouse, Lever & Ashby)](#global-remote-ai--modern-ats-direct-portals-greenhouse-lever--ashby) | **38** | **2,597** |
+| [UAE, Saudi Arabia & Gulf (GCC) Direct Career Portals](#uae-saudi-arabia--gulf-gcc-direct-career-portals) | **20** | **7,867** |
 | [Global Enterprise ATS Career Portals (Workday, SmartRecruiters, Eightfold & Phenom)](#global-enterprise-ats-career-portals-workday-smartrecruiters-eightfold--phenom) | **240** | **43,178** |
-| [Global, APAC & India Direct Corporate Career Portals (Oracle/Taleo, iCIMS, SuccessFactors & Custom)](#global-apac--india-direct-corporate-career-portals-oracletaleo-icims-successfactors--custom) | **266** | **162,291** |
+| [Global, APAC & India Direct Corporate Career Portals (Oracle/Taleo, iCIMS, SuccessFactors & Custom)](#global-apac--india-direct-corporate-career-portals-oracletaleo-icims-successfactors--custom) | **262** | **162,060** |
 
 ### Coverage by ATS Platform
 
 | ATS / Career Portal Platform | Employers | Share |
 | :--- | :---: | :---: |
-| **Workday** | **207** | 37.0% |
+| **Workday** | **208** | 37.1% |
 | **Custom Portal** | **205** | 36.6% |
 | **Oracle / Taleo** | **64** | 11.4% |
-| **Greenhouse** | **29** | 5.2% |
-| **Ashby** | **17** | 3.0% |
+| **Greenhouse** | **30** | 5.4% |
+| **Ashby** | **16** | 2.9% |
 | **Eightfold** | **14** | 2.5% |
-| **Enterprise ATS** | **13** | 2.3% |
+| **Enterprise ATS** | **12** | 2.1% |
 | **Lever** | **10** | 1.8% |
 | **iCIMS** | **1** | 0.2% |
 
@@ -145,6 +145,11 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 | **Edwards Lifesciences** | `Workday` | [edwards.wd5.myworkdayjobs.com](https://edwards.wd5.myworkdayjobs.com) | **42** | Direct | Pune, Mumbai | [1-Click Apply →](https://tivrin.com/companies/edwards-lifesciences-660) |
 | **Qatar Airways** | `Custom Portal` | [careers.qatarairways.com](https://careers.qatarairways.com) | **33** | Direct | Ahmedabad, Delhi | [1-Click Apply →](https://tivrin.com/companies/qatar-airways-28451) |
 | **Wood** | `Oracle / Taleo` | [ehif.fa.em2.oraclecloud.com](https://ehif.fa.em2.oraclecloud.com) | **27** | Direct | Chennai, Kolkata | [1-Click Apply →](https://tivrin.com/companies/wood-34029) |
+| **IND - Smith & Nephew Healthcare** | `Workday` | [smithnephew.wd5.myworkdayjobs.com](https://smithnephew.wd5.myworkdayjobs.com) | **22** | Direct | Pune, Hyderabad | [1-Click Apply →](https://tivrin.com/companies/ind-smith-and-nephew-healthcare-775) |
+| **Four Seasons Hotels** | `Custom Portal` | [careers.fourseasons.com](https://careers.fourseasons.com) | **8** | Direct | Mumbai, Bengaluru | [1-Click Apply →](https://tivrin.com/companies/four-seasons-hotels-34664) |
+| **QBE** | `Custom Portal` | [careers.qbe.com](https://careers.qbe.com) | **7** | Direct | Delhi, Mumbai | [1-Click Apply →](https://tivrin.com/companies/qbe-28967) |
+| **DSV** | `Custom Portal` | [jobs.dsv.com](https://jobs.dsv.com) | **6** | Direct | Noida | [1-Click Apply →](https://tivrin.com/companies/dsv-28960) |
+| **Recorded Future** | `Greenhouse` | [boards.greenhouse.io](https://boards.greenhouse.io/recordedfuture) | **4** | Direct | Mumbai, Bengaluru | [1-Click Apply →](https://tivrin.com/companies/recorded-future-967) |
 
 <p align="right"><a href="#awesome-direct-career-portals-500-verified-employers">↑ Back to top</a></p>
 
@@ -669,10 +674,6 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 | **Encalm Hospitality** | `Custom Portal` | [encalm.zohorecruit.in](https://encalm.zohorecruit.in) | **60** | Direct | Delhi, Goa | [1-Click Apply →](https://tivrin.com/companies/encalm-hospitality-36774) |
 | **Personnel Search Services Group** | `Custom Portal` | [careers.pssglobal.group](https://careers.pssglobal.group) | **59** | Direct | Mumbai, Pune | [1-Click Apply →](https://tivrin.com/companies/personnel-search-services-group-35000) |
 | **Sperton Global AS** | `Custom Portal` | [career.sperton.com](https://career.sperton.com) | **59** | Stated Pay | Navi Mumbai, Mumbai | [1-Click Apply →](https://tivrin.com/companies/sperton-global-as-21153) |
-| **Dana Incorporated** | `Custom Portal` | [jobs.dana.com](https://jobs.dana.com) | **58** | Direct | Pune, Chakan | [1-Click Apply →](https://tivrin.com/companies/dana-incorporated-33674) |
-| **Keysight Technologies** | `Enterprise ATS` | [keysight.jibeapply.com](https://keysight.jibeapply.com) | **58** | Direct | Gurugram, Bengaluru | [1-Click Apply →](https://tivrin.com/companies/keysight-technologies-31131) |
-| **Yrgcare** | `Custom Portal` | [yrgcare.zohorecruit.in](https://yrgcare.zohorecruit.in) | **58** | Direct | Chennai, Pune | [1-Click Apply →](https://tivrin.com/companies/yrgcare-33798) |
-| **Satincorp** | `Custom Portal` | [satincorp.zohorecruit.in](https://satincorp.zohorecruit.in) | **57** | Stated Pay | Bengaluru, Pune | [1-Click Apply →](https://tivrin.com/companies/satincorp-20406) |
 
 <p align="right"><a href="#awesome-direct-career-portals-500-verified-employers">↑ Back to top</a></p>
 

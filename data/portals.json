@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T12:18:44.453Z",
+  "updated_at": "2026-12-04T12:23:11.497Z",
   "source": "https://tivrin.com/companies",
-  "total_portals": 559,
-  "total_open_roles": 215890,
-  "stated_pay_employers": 54,
+  "total_portals": 560,
+  "total_open_roles": 215702,
+  "stated_pay_employers": 53,
   "portals": [
     {
       "name": "Paytm",
@@ -640,6 +640,66 @@
       "hubs": "Chennai, Kolkata",
       "region": "gulf-gcc",
       "tivrin_url": "https://tivrin.com/companies/wood-34029"
+    },
+    {
+      "name": "IND - Smith & Nephew Healthcare",
+      "slug": "ind-smith-and-nephew-healthcare-775",
+      "ats": "Workday",
+      "portal_url": "https://smithnephew.wd5.myworkdayjobs.com",
+      "portal_host": "smithnephew.wd5.myworkdayjobs.com",
+      "open_roles": 22,
+      "stated_pay": false,
+      "hubs": "Pune, Hyderabad",
+      "region": "gulf-gcc",
+      "tivrin_url": "https://tivrin.com/companies/ind-smith-and-nephew-healthcare-775"
+    },
+    {
+      "name": "Four Seasons Hotels",
+      "slug": "four-seasons-hotels-34664",
+      "ats": "Custom Portal",
+      "portal_url": "https://careers.fourseasons.com",
+      "portal_host": "careers.fourseasons.com",
+      "open_roles": 8,
+      "stated_pay": false,
+      "hubs": "Mumbai, Bengaluru",
+      "region": "gulf-gcc",
+      "tivrin_url": "https://tivrin.com/companies/four-seasons-hotels-34664"
+    },
+    {
+      "name": "QBE",
+      "slug": "qbe-28967",
+      "ats": "Custom Portal",
+      "portal_url": "https://careers.qbe.com",
+      "portal_host": "careers.qbe.com",
+      "open_roles": 7,
+      "stated_pay": false,
+      "hubs": "Delhi, Mumbai",
+      "region": "gulf-gcc",
+      "tivrin_url": "https://tivrin.com/companies/qbe-28967"
+    },
+    {
+      "name": "DSV",
+      "slug": "dsv-28960",
+      "ats": "Custom Portal",
+      "portal_url": "https://jobs.dsv.com",
+      "portal_host": "jobs.dsv.com",
+      "open_roles": 6,
+      "stated_pay": false,
+      "hubs": "Noida",
+      "region": "gulf-gcc",
+      "tivrin_url": "https://tivrin.com/companies/dsv-28960"
+    },
+    {
+      "name": "Recorded Future",
+      "slug": "recorded-future-967",
+      "ats": "Greenhouse",
+      "portal_url": "https://boards.greenhouse.io/recordedfuture",
+      "portal_host": "boards.greenhouse.io",
+      "open_roles": 4,
+      "stated_pay": false,
+      "hubs": "Mumbai, Bengaluru",
+      "region": "gulf-gcc",
+      "tivrin_url": "https://tivrin.com/companies/recorded-future-967"
     },
     {
       "name": "Accenture",
@@ -6664,54 +6724,6 @@
       "hubs": "Mumbai, Pune",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/personnel-search-services-group-35000"
-    },
-    {
-      "name": "Keysight Technologies",
-      "slug": "keysight-technologies-31131",
-      "ats": "Enterprise ATS",
-      "portal_url": "https://keysight.jibeapply.com",
-      "portal_host": "keysight.jibeapply.com",
-      "open_roles": 58,
-      "stated_pay": false,
-      "hubs": "Gurugram, Bengaluru",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/keysight-technologies-31131"
-    },
-    {
-      "name": "Dana Incorporated",
-      "slug": "dana-incorporated-33674",
-      "ats": "Custom Portal",
-      "portal_url": "https://jobs.dana.com",
-      "portal_host": "jobs.dana.com",
-      "open_roles": 58,
-      "stated_pay": false,
-      "hubs": "Pune, Chakan",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/dana-incorporated-33674"
-    },
-    {
-      "name": "Yrgcare",
-      "slug": "yrgcare-33798",
-      "ats": "Custom Portal",
-      "portal_url": "https://yrgcare.zohorecruit.in",
-      "portal_host": "yrgcare.zohorecruit.in",
-      "open_roles": 58,
-      "stated_pay": false,
-      "hubs": "Chennai, Pune",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/yrgcare-33798"
-    },
-    {
-      "name": "Satincorp",
-      "slug": "satincorp-20406",
-      "ats": "Custom Portal",
-      "portal_url": "https://satincorp.zohorecruit.in",
-      "portal_host": "satincorp.zohorecruit.in",
-      "open_roles": 57,
-      "stated_pay": true,
-      "hubs": "Bengaluru, Pune",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/satincorp-20406"
     }
   ]
 }
