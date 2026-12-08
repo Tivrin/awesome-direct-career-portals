@@ -22,7 +22,8 @@ const ROOT = path.resolve(__dirname, "..");
 const USER_AGENT = "TivrinCareerPortalsBot/1.0 (+https://github.com/Tivrin/awesome-direct-career-portals)";
 const MIN_PORTALS = Number(process.env.MIN_PORTALS || 500);
 const MAX_PORTALS = Number(process.env.MAX_PORTALS || 560);
-const CONCURRENCY = Number(process.env.CONCURRENCY || 16);
+const CONCURRENCY = Number(process.env.CONCURRENCY || 2);
+const REQUEST_GAP_MS = Number(process.env.REQUEST_GAP_MS || 120);
 
 const JUNK_EMPLOYER_RE =
   /^(confidential|anonymous|unknown|n\/a|none|hiring for|client of|leading\s|reputed\s|candidate experience|hr[\s\-–]+talent|talent acquisition|career\s*portal|career\s*site|apply\s*now|home\s*\||jobs?\s+at|svetness|worldwide$|sandbox|demo\.)|\b(recruitment agency|placement services?|manpower|staffing solutions?|quess|teamlease|adecco|randstad|kelly services|alliance recruitment|abc consultants|michael page|robert half|robert walters|hays|korn ferry|20four7va|careerjet|shine\.com|naukri|apna|ewor|jobgether|workers town|jobbasket|welo global|dataannotation|outlier\.ai|remotasks|telus international ai|adeeba|crazywhiz|endeavor it|weblee|gratitude|gst)\b/i;
@@ -149,11 +150,11 @@ async function fetchText(url, attempt = 1) {
   try {
     const res = await fetch(url, {
       headers: { "User-Agent": USER_AGENT, Accept: "text/html,application/json" },
-      signal: AbortSignal.timeout(15000),
+      signal: AbortSignal.timeout(25000),
     });
     if (res.status === 429 || res.status >= 500) {
-      if (attempt < 3) {
-        await new Promise((r) => setTimeout(r, 900 * attempt));
+      if (attempt < 4) {
+        await new Promise((r) => setTimeout(r, 1500 * attempt + Math.floor(Math.random() * 400)));
         return fetchText(url, attempt + 1);
       }
       return null;
@@ -161,8 +162,8 @@ async function fetchText(url, attempt = 1) {
     if (!res.ok) return null;
     return await res.text();
   } catch {
-    if (attempt < 3) {
-      await new Promise((r) => setTimeout(r, 700 * attempt));
+    if (attempt < 4) {
+      await new Promise((r) => setTimeout(r, 1200 * attempt + Math.floor(Math.random() * 400)));
       return fetchText(url, attempt + 1);
     }
     return null;
@@ -189,6 +190,28 @@ function extractSlugsFromDirectoryHtml(html) {
   let m;
   while ((m = re.exec(html))) out.push(m[1]);
   return out;
+}
+
+function extractDirectoryStatsFromHtml(html) {
+  const stats = new Map();
+  if (!html) return stats;
+  const cardRe = /href="\/companies\/([a-z0-9-]+-\d+)"([\s\S]{0,950}?)(?=<\/a>|$)/g;
+  let m;
+  while ((m = cardRe.exec(html))) {
+    const slug = m[1];
+    const block = m[2];
+    const roleMatch = block.match(/<b[^>]*>([\d,]+)<\/b>\s*<span[^>]*>\s*open\s+role/i);
+    const openRoles = roleMatch ? Number(roleMatch[1].replace(/,/g, "")) : 0;
+    const hiringMatch = block.match(/Hiring in\s+([^<]+)</i);
+    const hubsRaw = hiringMatch ? decodeHtml(hiringMatch[1]).replace(/\s*\+\d[\d,]*\s*$/, "").trim() : "";
+    if (!stats.has(slug)) {
+      stats.set(slug, {
+        openRoles: Number.isFinite(openRoles) && openRoles > 0 ? openRoles : 0,
+        hubs: hubsRaw && hubsRaw.length <= 44 ? hubsRaw : "",
+      });
+    }
+  }
+  return stats;
 }
 
 function extractHubs(html, descTag) {
@@ -227,6 +250,7 @@ function classifyRegion({ hubs, descTag, ats, name, isRemoteFeed, isGulfFeed, is
 }
 
 async function inspectCompany(slug, feedHints) {
+  if (REQUEST_GAP_MS > 0) await new Promise((r) => setTimeout(r, REQUEST_GAP_MS));
   const url = `https://tivrin.com/companies/${slug}`;
   const html = await fetchText(url);
   if (!html) return null;
@@ -396,12 +420,12 @@ ${rows}
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated directory of **${portals.length} verified global, remote, Gulf (GCC), and India/APAC employers' direct career portals** (**Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS & official corporate career sites**) representing **${totalOpenRoles.toLocaleString("en-US")}+ live open roles** — synced directly from [**Tivrin**](https://tivrin.com/go/github) (**600,000+ open opportunities across 33,000+ employers**).
+Daily auto-updated directory of **${portals.length} verified global, remote, Gulf (GCC), and India/APAC employers' direct career portals** (**Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS & official corporate career sites**) representing **${totalOpenRoles.toLocaleString("en-US")}+ live open roles** — synced directly from [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**).
 
 <p>
   <a href="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml"><img src="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml/badge.svg" alt="Daily Career Portals Sync" /></a>
-  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="AI Job Copilot Extension" /></a>
-  <a href="https://tivrin.com/companies"><img src="https://img.shields.io/badge/All_33,000+_Employers-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Browse All Employers on Tivrin" /></a>
+  <a href="https://tivrin.com/extension"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="AI Job Copilot Extension" /></a>
+  <a href="https://tivrin.com/companies"><img src="https://img.shields.io/badge/All_34,000+_Employers-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Browse All Employers on Tivrin" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Alerts" /></a>
 </p>
 
@@ -441,10 +465,10 @@ ${atsRows}
 
 ## Candidate & Developer Toolkit
 
-- [**1-Click Autofill Chrome Extension**](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) — Autofill Workday, Greenhouse, Lever, Ashby, and every company's careers site in 1 click.
+- [**1-Click Autofill Extension (Chrome, Edge, Firefox, Opera)**](https://tivrin.com/extension) — Autofill Workday, Greenhouse, Lever, Ashby, and every company's careers site in 1 click ([Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) · [Download Desktop & Mobile Apps](https://tivrin.com/download)).
 - [**ATS Resume Templates & Negotiation Scripts (OSS)**](https://github.com/Tivrin/ats-resume-and-negotiation-templates) — Open-source Markdown, LaTeX & Plaintext resumes, counter-offer scripts & STAR interview guides.
-- [**AI JD Keyword Match**](https://tivrin.com/tools/jd-match) · [**ATS Resume Score**](https://tivrin.com/tools/resume-score) · [**Offer Compare**](https://tivrin.com/tools/offer-compare) · [**Salary Calculator**](https://tivrin.com/tools/salary-calculator)
-- [**Query Live Roles Inside Claude, ChatGPT or Cursor (MCP)**](https://tivrin.com/go/github) — \`claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public\` ([MCP setup & CLI](https://github.com/Tivrin/tivrin-mcp-server))
+- [**AI JD Keyword Match**](https://tivrin.com/tools/jd-match) · [**ATS Resume Score**](https://tivrin.com/tools/resume-score) · [**Offer Compare**](https://tivrin.com/tools/offer-compare) · [**Salary Calculator**](https://tivrin.com/tools/salary-calculator) · [**2026 Hiring Pulse Report**](https://tivrin.com/reports/hiring-pulse-2026)
+- [**Query Live Roles Inside Claude, ChatGPT or Cursor (Zero-Auth MCP)**](https://tivrin.com/mcp/public) — \`claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public\` ([MCP setup & CLI](https://github.com/Tivrin/tivrin-mcp-server) · [Connector Guide](https://tivrin.com/connector))
 
 ### For Hiring Teams & Staffing Agencies
 
@@ -473,7 +497,7 @@ Want to suggest a direct employer career portal or ATS classifier improvement? S
 
 <div align="center">
 
-Built by [**Tivrin**](https://tivrin.com/go/github) · [Browse All 33,000+ Employers](https://tivrin.com/companies) · [Chrome Extension](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) · [iOS](https://apps.apple.com/in/app/id6831881624) · [Android](https://play.google.com/store/apps/details?id=com.highlisted.app) · [MCP Server](https://github.com/Tivrin/tivrin-mcp-server)
+Built by [**Tivrin**](https://tivrin.com) · [Browse All 34,000+ Employers](https://tivrin.com/companies) · [2026 Hiring Pulse](https://tivrin.com/reports/hiring-pulse-2026) · [Download Apps](https://tivrin.com/download) · [Browser Extension](https://tivrin.com/extension) · [iOS](https://apps.apple.com/in/app/id6831881624) · [Android](https://play.google.com/store/apps/details?id=com.highlisted.app) · [MCP Server](https://github.com/Tivrin/tivrin-mcp-server)
 
 </div>
 `;
@@ -482,8 +506,26 @@ Built by [**Tivrin**](https://tivrin.com/go/github) · [Browse All 33,000+ Emplo
 async function main() {
   console.log("Discovering live verified employers from https://tivrin.com/companies + RSS JSON feeds...");
   const slugSet = new Set();
+  const knownNames = new Set();
   const feedHints = { remote: new Set(), gulf: new Set(), global: new Set() };
   const feedEmployersToQuery = new Set();
+
+  // 0. Load verified portal baseline from data/portals.json
+  const prevMap = new Map();
+  try {
+    const prevRaw = await fs.readFile(path.join(ROOT, "data", "portals.json"), "utf8");
+    const prevJson = JSON.parse(prevRaw);
+    for (const p of prevJson.portals || []) {
+      if (p?.slug && p?.portal_url) {
+        prevMap.set(p.slug, p);
+        slugSet.add(p.slug);
+      }
+      if (p?.name) knownNames.add(normalizeKey(p.name));
+    }
+    console.log(`Loaded ${prevMap.size} verified portals from data/portals.json.`);
+  } catch {
+    // ignore if initial run
+  }
 
   // 1. Live RSS JSON feeds for remote, gulf, global, ai-ml, tech, finance
   const feedTopics = ["remote", "gulf", "global", "ai-ml", "tech", "finance"];
@@ -510,27 +552,85 @@ async function main() {
     }
   }));
 
-  // 2. Paginated top directory pages (pages 1..15 -> 900 top open-role employers)
-  const pageNums = Array.from({ length: 15 }, (_, i) => i + 1);
-  const pageHtmls = await mapConcurrent(pageNums, 8, (p) => fetchText(`https://tivrin.com/companies?page=${p}`));
+  // 2. Paginated top directory pages (pages 1..10 -> ~600 top active employers, polite concurrency=2)
+  const dirStats = new Map();
+  const pageNums = Array.from({ length: 10 }, (_, i) => i + 1);
+  const pageHtmls = await mapConcurrent(pageNums, 2, (p) => fetchText(`https://tivrin.com/companies?page=${p}`));
   for (const html of pageHtmls) {
     for (const slug of extractSlugsFromDirectoryHtml(html)) slugSet.add(slug);
+    for (const [slug, st] of extractDirectoryStatsFromHtml(html)) dirStats.set(slug, st);
   }
 
-  // 3. Curated global/remote/Gulf/India seeds + RSS feed employer names
-  const allQueries = [...new Set([...SEED_QUERIES, ...[...feedEmployersToQuery].slice(0, 90)])];
-  const seedHtmls = await mapConcurrent(allQueries, 12, (q) =>
+  // 3. Focused incremental searches (top new remote/global/GCC queries not yet in baseline, polite concurrency=2)
+  const allQueries = [...new Set([...SEED_QUERIES, ...[...feedEmployersToQuery].slice(0, 40)])]
+    .filter((q) => {
+      const k = normalizeKey(q);
+      return ![...knownNames].some((kn) => kn.includes(k));
+    })
+    .slice(0, 15);
+  console.log(`Querying ${allQueries.length} incremental employer searches (concurrency=2)...`);
+  const seedHtmls = await mapConcurrent(allQueries, 2, (q) =>
     fetchText(`https://tivrin.com/companies?q=${encodeURIComponent(q)}`)
   );
   for (const html of seedHtmls) {
-    for (const slug of extractSlugsFromDirectoryHtml(html).slice(0, 3)) slugSet.add(slug);
+    for (const slug of extractSlugsFromDirectoryHtml(html).slice(0, 2)) slugSet.add(slug);
+    for (const [slug, st] of extractDirectoryStatsFromHtml(html)) dirStats.set(slug, st);
   }
 
-  const allSlugs = [...slugSet];
-  console.log(`Inspecting ${allSlugs.length} candidate employer pages (concurrency=${CONCURRENCY})...`);
-  const inspected = await mapConcurrent(allSlugs, CONCURRENCY, (slug) => inspectCompany(slug, feedHints));
+  // 4. Refresh live counts on baseline entries seen on directory pages + inspect new candidates & a daily audit rotation
+  const refreshedPrev = new Map();
+  for (const [slug, prev] of prevMap) {
+    const cleanPrevPortal = cleanPortalUrl(prev.portal_url);
+    if (!cleanPrevPortal || JUNK_EMPLOYER_RE.test(prev.name) || /\bgst\b/i.test(prev.name)) continue;
+    const st = dirStats.get(slug);
+    const nKey = normalizeKey(prev.name);
+    const isRemoteFeed = feedHints.remote.has(nKey);
+    const isGulfFeed = feedHints.gulf.has(nKey);
+    const isGlobalFeed = feedHints.global.has(nKey);
+    const updatedHubs = st?.hubs || prev.hubs;
+    const region = classifyRegion({
+      hubs: updatedHubs,
+      descTag: "",
+      ats: prev.ats,
+      name: prev.name,
+      isRemoteFeed,
+      isGulfFeed,
+      isGlobalFeed,
+    });
+    refreshedPrev.set(slug, {
+      ...prev,
+      open_roles: st?.openRoles > 0 ? st.openRoles : prev.open_roles,
+      hubs: isRemoteFeed && !/remote/i.test(updatedHubs) ? `${updatedHubs} · Remote` : updatedHubs,
+      region,
+    });
+  }
 
-  const valid = inspected.filter(Boolean).sort((a, b) => b.open_roles - a.open_roles);
+  const newSlugs = [...slugSet].filter((s) => !prevMap.has(s));
+  const dayBucket = Math.floor(Date.now() / 86400000) % 9;
+  const auditRotation = [...prevMap.keys()].filter((_, idx) => idx % 9 === dayBucket);
+  const auditSample = auditRotation.slice(0, 45);
+  const fullRebuild = prevMap.size < MIN_PORTALS;
+  const slugsToInspect = fullRebuild
+    ? [...slugSet].slice(0, 720)
+    : [...newSlugs.slice(0, 60), ...auditSample];
+
+  console.log(
+    `Inspecting ${slugsToInspect.length} candidate employer pages cleanly ` +
+    `(${newSlugs.length} new discovered, ${auditSample.length} daily audit sample, concurrency=${CONCURRENCY})...`
+  );
+  const inspectedList = await mapConcurrent(slugsToInspect, CONCURRENCY, (slug) => inspectCompany(slug, feedHints));
+  for (let i = 0; i < slugsToInspect.length; i++) {
+    const slug = slugsToInspect[i];
+    const fresh = inspectedList[i];
+    if (fresh) {
+      refreshedPrev.set(slug, fresh);
+    } else if (!fullRebuild && auditSample.includes(slug)) {
+      // Only remove rotated audit slug if not actively listed in today's directory snapshot and floor stays healthy
+      if (!dirStats.has(slug) && refreshedPrev.size > MIN_PORTALS + 20) refreshedPrev.delete(slug);
+    }
+  }
+
+  const valid = [...refreshedPrev.values()].filter(Boolean).sort((a, b) => b.open_roles - a.open_roles);
   const seenNames = new Set();
   const seenHosts = new Set();
   const deduped = [];
