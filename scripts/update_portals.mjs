@@ -444,7 +444,13 @@ ${atsRows}
 - [**1-Click Autofill Chrome Extension**](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) — Autofill Workday, Greenhouse, Lever, Ashby, and every company's careers site in 1 click.
 - [**ATS Resume Templates & Negotiation Scripts (OSS)**](https://github.com/Tivrin/ats-resume-and-negotiation-templates) — Open-source Markdown, LaTeX & Plaintext resumes, counter-offer scripts & STAR interview guides.
 - [**AI JD Keyword Match**](https://tivrin.com/tools/jd-match) · [**ATS Resume Score**](https://tivrin.com/tools/resume-score) · [**Offer Compare**](https://tivrin.com/tools/offer-compare) · [**Salary Calculator**](https://tivrin.com/tools/salary-calculator)
-- [**Query Live Roles Inside Claude, ChatGPT or Cursor (MCP)**](https://github.com/Tivrin/tivrin-mcp-server) — \`claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public\`
+- [**Query Live Roles Inside Claude, ChatGPT or Cursor (MCP)**](https://tivrin.com/go/github) — \`claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public\` ([MCP setup & CLI](https://github.com/Tivrin/tivrin-mcp-server))
+
+### For Hiring Teams & Staffing Agencies
+
+- [**AI Job Description & Scorecard Generator**](https://tivrin.com/tools/jd-generator) — Turn a role brief into a structured JD, interview rubric, and 20-second publish link.
+- [**Hiring Cost & ROI Calculator**](https://tivrin.com/tools/hiring-cost-calculator) — Compare agency fees vs. AI-screened direct hiring across global markets.
+- [**Staffing Agency Pro**](https://tivrin.com/agencies) · [**Hiring Autopilot for Employers**](https://tivrin.com/employers) · [**Embeddable Widgets & Live Hiring Badges**](https://tivrin.com/widgets)
 
 ---
 
