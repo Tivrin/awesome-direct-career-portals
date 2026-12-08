@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T20:17:09.019Z",
+  "updated_at": "2026-12-08T20:34:40.354Z",
   "source": "https://tivrin.com/companies",
   "total_portals": 560,
-  "total_open_roles": 196672,
+  "total_open_roles": 196683,
   "stated_pay_employers": 44,
   "portals": [
     {
@@ -2958,6 +2958,18 @@
       "tivrin_url": "https://tivrin.com/companies/haleon-india-consumer-health-161"
     },
     {
+      "name": "BlackRock",
+      "slug": "blackrock-89",
+      "ats": "Workday",
+      "portal_url": "https://blackrock.wd1.myworkdayjobs.com",
+      "portal_host": "blackrock.wd1.myworkdayjobs.com",
+      "open_roles": 46,
+      "stated_pay": false,
+      "hubs": "Mumbai, Gurugram",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/blackrock-89"
+    },
+    {
       "name": "KONE Elevator India P.Ltd",
       "slug": "kone-elevator-india-p-ltd-166",
       "ats": "Workday",
@@ -3090,18 +3102,6 @@
       "tivrin_url": "https://tivrin.com/companies/applyboard-186"
     },
     {
-      "name": "Invesco",
-      "slug": "invesco-187",
-      "ats": "Workday",
-      "portal_url": "https://invesco.wd1.myworkdayjobs.com",
-      "portal_host": "invesco.wd1.myworkdayjobs.com",
-      "open_roles": 43,
-      "stated_pay": false,
-      "hubs": "Hyderabad",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/invesco-187"
-    },
-    {
       "name": "VML/WPP Enterprise Solutions",
       "slug": "vml-wpp-enterprise-solutions-401",
       "ats": "Greenhouse",
@@ -3150,6 +3150,18 @@
       "tivrin_url": "https://tivrin.com/companies/ensemble-health-partners-india-601"
     },
     {
+      "name": "Invesco",
+      "slug": "invesco-187",
+      "ats": "Workday",
+      "portal_url": "https://invesco.wd1.myworkdayjobs.com",
+      "portal_host": "invesco.wd1.myworkdayjobs.com",
+      "open_roles": 42,
+      "stated_pay": false,
+      "hubs": "Hyderabad",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/invesco-187"
+    },
+    {
       "name": "Chevron",
       "slug": "chevron-88",
       "ats": "Workday",
@@ -3160,6 +3172,18 @@
       "hubs": "Bengaluru",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/chevron-88"
+    },
+    {
+      "name": "Millennium",
+      "slug": "millennium-28833",
+      "ats": "Eightfold",
+      "portal_url": "https://mlp.eightfold.ai",
+      "portal_host": "mlp.eightfold.ai",
+      "open_roles": 42,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Mumbai",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/millennium-28833"
     },
     {
       "name": "Becton Dickinson",
@@ -3196,18 +3220,6 @@
       "hubs": "Bengaluru, Maharashtra",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/fortive-34161"
-    },
-    {
-      "name": "BlackRock",
-      "slug": "blackrock-89",
-      "ats": "Workday",
-      "portal_url": "https://blackrock.wd1.myworkdayjobs.com",
-      "portal_host": "blackrock.wd1.myworkdayjobs.com",
-      "open_roles": 40,
-      "stated_pay": false,
-      "hubs": "Mumbai, Gurugram",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/blackrock-89"
     },
     {
       "name": "IQVIA",
@@ -3306,18 +3318,6 @@
       "tivrin_url": "https://tivrin.com/companies/slb-28831"
     },
     {
-      "name": "Millennium",
-      "slug": "millennium-28833",
-      "ats": "Eightfold",
-      "portal_url": "https://mlp.eightfold.ai",
-      "portal_host": "mlp.eightfold.ai",
-      "open_roles": 40,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Mumbai",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/millennium-28833"
-    },
-    {
       "name": "Baker Hughes",
       "slug": "baker-hughes-29091",
       "ats": "Workday",
@@ -3402,6 +3402,18 @@
       "tivrin_url": "https://tivrin.com/companies/samsung-india-electronics-688"
     },
     {
+      "name": "St. Charles",
+      "slug": "st-charles-205",
+      "ats": "Workday",
+      "portal_url": "https://stcharles.wd1.myworkdayjobs.com",
+      "portal_host": "stcharles.wd1.myworkdayjobs.com",
+      "open_roles": 39,
+      "stated_pay": false,
+      "hubs": "Odisha, Tamil Nadu",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/st-charles-205"
+    },
+    {
       "name": "Atotech Global Services",
       "slug": "atotech-global-services-181",
       "ats": "Workday",
@@ -3412,18 +3424,6 @@
       "hubs": "Bengaluru, Whitefield",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/atotech-global-services-181"
-    },
-    {
-      "name": "St. Charles",
-      "slug": "st-charles-205",
-      "ats": "Workday",
-      "portal_url": "https://stcharles.wd1.myworkdayjobs.com",
-      "portal_host": "stcharles.wd1.myworkdayjobs.com",
-      "open_roles": 38,
-      "stated_pay": false,
-      "hubs": "Odisha, Tamil Nadu",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/st-charles-205"
     },
     {
       "name": "Oliver - Apac",
@@ -3527,7 +3527,7 @@
       "ats": "Workday",
       "portal_url": "https://novonesis.wd103.myworkdayjobs.com",
       "portal_host": "novonesis.wd103.myworkdayjobs.com",
-      "open_roles": 9,
+      "open_roles": 12,
       "stated_pay": false,
       "hubs": "Bengaluru, Tal",
       "region": "global-ats",
@@ -3961,7 +3961,7 @@
       "portal_host": "ltimindtree.ripplehire.com",
       "open_roles": 552,
       "stated_pay": false,
-      "hubs": "Bengaluru, Hyderabad",
+      "hubs": "Bengaluru, Pune",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/ltimindtree-14472"
     },

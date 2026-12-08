@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and India/APAC employers' direct career portals** (**Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS & official corporate career sites**) representing **196,672+ live open roles** — synced directly from [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**).
+Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and India/APAC employers' direct career portals** (**Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS & official corporate career sites**) representing **196,683+ live open roles** — synced directly from [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**).
 
 <p>
   <a href="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml"><img src="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml/badge.svg" alt="Daily Career Portals Sync" /></a>
@@ -23,7 +23,7 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 
 <p>
   <img src="https://img.shields.io/badge/Verified_Direct_Portals-560-16a34a?style=flat-square" alt="Verified Direct Portals" />
-  <img src="https://img.shields.io/badge/Live_Open_Roles-196,672+-2563eb?style=flat-square" alt="Live Open Roles" />
+  <img src="https://img.shields.io/badge/Live_Open_Roles-196,683+-2563eb?style=flat-square" alt="Live Open Roles" />
   <img src="https://img.shields.io/badge/Stated_Pay_Employers-44-7c3aed?style=flat-square" alt="Stated Pay Employers" />
   <img src="https://img.shields.io/badge/Updates-Daily_at_06:45_UTC-111111?style=flat-square" alt="Daily Sync" />
 </p>
@@ -36,9 +36,9 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 
 ## Live Directory Summary
 
-- **Last synced:** `Tue, 08 Dec 2026 20:17:09 UTC`
+- **Last synced:** `Tue, 08 Dec 2026 20:34:40 UTC`
 - **Verified direct career portals:** **560** employers (**44** with employer-stated pay ranges visible)
-- **Live open roles across listed portals:** **196,672+**
+- **Live open roles across listed portals:** **196,683+**
 - **Machine-readable open exports:** [`data/portals.json`](data/portals.json) · [`data/portals.csv`](data/portals.csv)
 
 ### Coverage by Category
@@ -47,7 +47,7 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 | :--- | :---: | :---: |
 | [Global Remote, AI & Modern ATS Direct Portals (Greenhouse, Lever & Ashby)](#global-remote-ai--modern-ats-direct-portals-greenhouse-lever--ashby) | **39** | **2,715** |
 | [UAE, Saudi Arabia & Gulf (GCC) Direct Career Portals](#uae-saudi-arabia--gulf-gcc-direct-career-portals) | **17** | **6,930** |
-| [Global Enterprise ATS Career Portals (Workday, SmartRecruiters, Eightfold & Phenom)](#global-enterprise-ats-career-portals-workday-smartrecruiters-eightfold--phenom) | **239** | **37,731** |
+| [Global Enterprise ATS Career Portals (Workday, SmartRecruiters, Eightfold & Phenom)](#global-enterprise-ats-career-portals-workday-smartrecruiters-eightfold--phenom) | **239** | **37,742** |
 | [Global, APAC & India Direct Corporate Career Portals (Oracle/Taleo, iCIMS, SuccessFactors & Custom)](#global-apac--india-direct-corporate-career-portals-oracletaleo-icims-successfactors--custom) | **265** | **149,296** |
 
 ### Coverage by ATS Platform
@@ -354,6 +354,7 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 | **F5 Networks Innovation SEZ Private Limited (India)** | `Workday` | [ffive.wd5.myworkdayjobs.com](https://ffive.wd5.myworkdayjobs.com) | **48** | Direct | Hyderabad, Bengaluru | [1-Click Apply →](https://tivrin.com/companies/f5-networks-innovation-sez-private-limited-india-644) |
 | **Haleon** | `Eightfold` | [haleon.eightfold.ai](https://haleon.eightfold.ai) | **48** | Direct | Bengaluru, Gurugram | [1-Click Apply →](https://tivrin.com/companies/haleon-34165) |
 | **Saks OFF 5TH** | `Workday` | [mywdhr.wd1.myworkdayjobs.com](https://mywdhr.wd1.myworkdayjobs.com) | **47** | Direct | Bengaluru | [1-Click Apply →](https://tivrin.com/companies/saks-off-5th-30713) |
+| **BlackRock** | `Workday` | [blackrock.wd1.myworkdayjobs.com](https://blackrock.wd1.myworkdayjobs.com) | **46** | Direct | Mumbai, Gurugram | [1-Click Apply →](https://tivrin.com/companies/blackrock-89) |
 | **Haleon India Consumer Health** | `Workday` | [gsknch.wd3.myworkdayjobs.com](https://gsknch.wd3.myworkdayjobs.com) | **46** | Direct | Bengaluru, Gurugram | [1-Click Apply →](https://tivrin.com/companies/haleon-india-consumer-health-161) |
 | **KONE Elevator India P.Ltd** | `Workday` | [kone.wd3.myworkdayjobs.com](https://kone.wd3.myworkdayjobs.com) | **45** | Direct | Chennai, Pune | [1-Click Apply →](https://tivrin.com/companies/kone-elevator-india-p-ltd-166) |
 | **Regeneron** | `Workday` | [regeneron.wd1.myworkdayjobs.com](https://regeneron.wd1.myworkdayjobs.com) | **45** | Direct | Hyderabad | [1-Click Apply →](https://tivrin.com/companies/regeneron-170) |
@@ -368,20 +369,19 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 | **ApplyBoard** | `Workday` | [applyboard.wd3.myworkdayjobs.com](https://applyboard.wd3.myworkdayjobs.com) | **43** | Direct | Gurugram, Ahmedabad | [1-Click Apply →](https://tivrin.com/companies/applyboard-186) |
 | **Danisco** | `Workday` | [iff.wd5.myworkdayjobs.com](https://iff.wd5.myworkdayjobs.com) | **43** | Direct | Hyderabad, Mumbai | [1-Click Apply →](https://tivrin.com/companies/danisco-597) |
 | **Ensemble Health Partners India,** | `Workday` | [ensemblehp.wd5.myworkdayjobs.com](https://ensemblehp.wd5.myworkdayjobs.com) | **43** | Direct | Hyderabad | [1-Click Apply →](https://tivrin.com/companies/ensemble-health-partners-india-601) |
-| **Invesco** | `Workday` | [invesco.wd1.myworkdayjobs.com](https://invesco.wd1.myworkdayjobs.com) | **43** | Direct | Hyderabad | [1-Click Apply →](https://tivrin.com/companies/invesco-187) |
 | **Lowes** | `Workday` | [lowes.wd5.myworkdayjobs.com](https://lowes.wd5.myworkdayjobs.com) | **43** | Direct | Bengaluru | [1-Click Apply →](https://tivrin.com/companies/lowes-599) |
 | **VML/WPP Enterprise Solutions** | `Greenhouse` | [boards.greenhouse.io](https://boards.greenhouse.io/vmlenterprisesolutions) | **43** | Direct | Noida, Bengaluru | [1-Click Apply →](https://tivrin.com/companies/vml-wpp-enterprise-solutions-401) |
 | **Chevron** | `Workday` | [chevron.wd5.myworkdayjobs.com](https://chevron.wd5.myworkdayjobs.com) | **42** | Direct | Bengaluru | [1-Click Apply →](https://tivrin.com/companies/chevron-88) |
+| **Invesco** | `Workday` | [invesco.wd1.myworkdayjobs.com](https://invesco.wd1.myworkdayjobs.com) | **42** | Direct | Hyderabad | [1-Click Apply →](https://tivrin.com/companies/invesco-187) |
+| **Millennium** | `Eightfold` | [mlp.eightfold.ai](https://mlp.eightfold.ai) | **42** | Direct | Bengaluru, Mumbai | [1-Click Apply →](https://tivrin.com/companies/millennium-28833) |
 | **Becton Dickinson** | `Workday` | [bdx.wd1.myworkdayjobs.com](https://bdx.wd1.myworkdayjobs.com) | **41** | Direct | Bengaluru, Gurugram | [1-Click Apply →](https://tivrin.com/companies/becton-dickinson-172) |
 | **Fortive** | `Eightfold` | [fortive.eightfold.ai](https://fortive.eightfold.ai) | **41** | Direct | Bengaluru, Maharashtra | [1-Click Apply →](https://tivrin.com/companies/fortive-34161) |
 | **Ingram Micro** | `Workday` | [ingrammicro.wd5.myworkdayjobs.com](https://ingrammicro.wd5.myworkdayjobs.com) | **41** | Direct | Mumbai, Delhi | [1-Click Apply →](https://tivrin.com/companies/ingram-micro-560) |
 | **Baker Hughes** | `Workday` | [bakerhughes.wd5.myworkdayjobs.com](https://bakerhughes.wd5.myworkdayjobs.com) | **40** | Direct | Bengaluru, Pune | [1-Click Apply →](https://tivrin.com/companies/baker-hughes-29091) |
-| **BlackRock** | `Workday` | [blackrock.wd1.myworkdayjobs.com](https://blackrock.wd1.myworkdayjobs.com) | **40** | Direct | Mumbai, Gurugram | [1-Click Apply →](https://tivrin.com/companies/blackrock-89) |
 | **HighRadius** | `Greenhouse` | [boards.greenhouse.io](https://boards.greenhouse.io/highradius) | **40** | Direct | Hyderabad | [1-Click Apply →](https://tivrin.com/companies/highradius-28829) |
 | **Instawork** | `Greenhouse` | [boards.greenhouse.io](https://boards.greenhouse.io/instawork) | **40** | Stated Pay | Bengaluru | [1-Click Apply →](https://tivrin.com/companies/instawork-407) |
 | **IQVIA** | `Workday` | [iqvia.wd1.myworkdayjobs.com](https://iqvia.wd1.myworkdayjobs.com) | **40** | Direct | Bengaluru, Kochi | [1-Click Apply →](https://tivrin.com/companies/iqvia-176) |
 | **LNW India Solutions** | `Workday` | [lnw.wd5.myworkdayjobs.com](https://lnw.wd5.myworkdayjobs.com) | **40** | Direct | Bengaluru, Pune | [1-Click Apply →](https://tivrin.com/companies/lnw-india-solutions-628) |
-| **Millennium** | `Eightfold` | [mlp.eightfold.ai](https://mlp.eightfold.ai) | **40** | Direct | Bengaluru, Mumbai | [1-Click Apply →](https://tivrin.com/companies/millennium-28833) |
 | **NAB** | `Workday` | [nab.wd3.myworkdayjobs.com](https://nab.wd3.myworkdayjobs.com) | **40** | Direct | Gurugram, Bengaluru | [1-Click Apply →](https://tivrin.com/companies/nab-30671) |
 | **Point72** | `Greenhouse` | [boards.greenhouse.io](https://boards.greenhouse.io/point72) | **40** | Direct | Bengaluru | [1-Click Apply →](https://tivrin.com/companies/point72-408) |
 | **Samsara** | `Greenhouse` | [boards.greenhouse.io](https://boards.greenhouse.io/samsara) | **40** | Direct | Goa, Odisha | [1-Click Apply →](https://tivrin.com/companies/samsara-656) |
@@ -391,18 +391,18 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 | **InMobi** | `Greenhouse` | [boards.greenhouse.io](https://boards.greenhouse.io/inmobi) | **39** | Direct | Bengaluru, Lucknow | [1-Click Apply →](https://tivrin.com/companies/inmobi-83) |
 | **Rubrik** | `Greenhouse` | [boards.greenhouse.io](https://boards.greenhouse.io/rubrik) | **39** | Direct | Bengaluru, Mumbai | [1-Click Apply →](https://tivrin.com/companies/rubrik-87) |
 | **Samsung India Electronics** | `Workday` | [sec.wd3.myworkdayjobs.com](https://sec.wd3.myworkdayjobs.com) | **39** | Direct | Bengaluru, Noida | [1-Click Apply →](https://tivrin.com/companies/samsung-india-electronics-688) |
+| **St. Charles** | `Workday` | [stcharles.wd1.myworkdayjobs.com](https://stcharles.wd1.myworkdayjobs.com) | **39** | Direct | Odisha, Tamil Nadu | [1-Click Apply →](https://tivrin.com/companies/st-charles-205) |
 | **Vishay Components** | `Workday` | [vishay.wd3.myworkdayjobs.com](https://vishay.wd3.myworkdayjobs.com) | **39** | Direct | Mumbai, Loni | [1-Click Apply →](https://tivrin.com/companies/as035-vishay-components-616) |
 | **Atotech Global Services** | `Workday` | [mksinst.wd1.myworkdayjobs.com](https://mksinst.wd1.myworkdayjobs.com) | **38** | Direct | Bengaluru, Whitefield | [1-Click Apply →](https://tivrin.com/companies/atotech-global-services-181) |
 | **Carrier** | `Workday` | [carrier.wd5.myworkdayjobs.com](https://carrier.wd5.myworkdayjobs.com) | **38** | Direct | Hyderabad, Chennai | [1-Click Apply →](https://tivrin.com/companies/carrier-28845) |
 | **First Advantage Global Operating Center (GOC)** | `Workday` | [firstadvantage.wd5.myworkdayjobs.com](https://firstadvantage.wd5.myworkdayjobs.com) | **38** | Direct | Bengaluru… | [1-Click Apply →](https://tivrin.com/companies/first-advantage-global-operating-center-goc-710) |
 | **Oliver - Apac** | `Greenhouse` | [boards.greenhouse.io](https://boards.greenhouse.io/oliverseapac) | **38** | Direct | Mumbai, Gurugram | [1-Click Apply →](https://tivrin.com/companies/oliver-apac-445) |
-| **St. Charles** | `Workday` | [stcharles.wd1.myworkdayjobs.com](https://stcharles.wd1.myworkdayjobs.com) | **38** | Direct | Odisha, Tamil Nadu | [1-Click Apply →](https://tivrin.com/companies/st-charles-205) |
 | **Altera** | `Workday` | [altera.wd1.myworkdayjobs.com](https://altera.wd1.myworkdayjobs.com) | **37** | Direct | Bengaluru | [1-Click Apply →](https://tivrin.com/companies/altera-188) |
 | **Empower Global Business Services** | `Workday` | [empower.wd12.myworkdayjobs.com](https://empower.wd12.myworkdayjobs.com) | **37** | Direct | Bengaluru, Gurugram | [1-Click Apply →](https://tivrin.com/companies/empower-global-business-services-203) |
 | **o9 Solutions Management** | `Workday` | [o9solutions.wd5.myworkdayjobs.com](https://o9solutions.wd5.myworkdayjobs.com) | **37** | Direct | Bengaluru | [1-Click Apply →](https://tivrin.com/companies/o9-solutions-management-617) |
 | **Ethos Life** | `Greenhouse` | [boards.greenhouse.io](https://boards.greenhouse.io/ethoslife) | **36** | Direct | Bengaluru | [1-Click Apply →](https://tivrin.com/companies/ethos-life-405) |
 | **Thomson Reuters** | `Workday` | [thomsonreuters.wd5.myworkdayjobs.com](https://thomsonreuters.wd5.myworkdayjobs.com) | **34** | Direct | Bengaluru, Hyderabad | [1-Click Apply →](https://tivrin.com/companies/thomson-reuters-85) |
-| **Novonesis** | `Workday` | [novonesis.wd103.myworkdayjobs.com](https://novonesis.wd103.myworkdayjobs.com) | **9** | Direct | Bengaluru, Tal | [1-Click Apply →](https://tivrin.com/companies/novonesis-35050) |
+| **Novonesis** | `Workday` | [novonesis.wd103.myworkdayjobs.com](https://novonesis.wd103.myworkdayjobs.com) | **12** | Direct | Bengaluru, Tal | [1-Click Apply →](https://tivrin.com/companies/novonesis-35050) |
 | **EXFO** | `Workday` | [exfo.wd10.myworkdayjobs.com](https://exfo.wd10.myworkdayjobs.com) | **1** | Direct | Gurugram | [1-Click Apply →](https://tivrin.com/companies/exfo-30784) |
 
 <p align="right"><a href="#awesome-direct-career-portals-500-verified-employers">↑ Back to top</a></p>
@@ -449,7 +449,7 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 | **D J Sanghvi Career Site** | `Oracle / Taleo` | [fa-elxu-saasfaprod1.fa.ocs.oraclecloud.com](https://fa-elxu-saasfaprod1.fa.ocs.oraclecloud.com) | **603** | Direct | Mumbai, Dhule | [1-Click Apply →](https://tivrin.com/companies/d-j-sanghvi-career-site-34075) |
 | **Xoriant** | `Custom Portal` | [careers.xoriant.com](https://careers.xoriant.com) | **570** | Direct | Bengaluru, Pune | [1-Click Apply →](https://tivrin.com/companies/xoriant-28782) |
 | **Qualcomm** | `Custom Portal` | [careers.qualcomm.com](https://careers.qualcomm.com) | **553** | Direct | Bengaluru, Hyderabad | [1-Click Apply →](https://tivrin.com/companies/qualcomm-14481) |
-| **LTIMindtree** | `Custom Portal` | [ltimindtree.ripplehire.com](https://ltimindtree.ripplehire.com) | **552** | Direct | Bengaluru, Hyderabad | [1-Click Apply →](https://tivrin.com/companies/ltimindtree-14472) |
+| **LTIMindtree** | `Custom Portal` | [ltimindtree.ripplehire.com](https://ltimindtree.ripplehire.com) | **552** | Direct | Bengaluru, Pune | [1-Click Apply →](https://tivrin.com/companies/ltimindtree-14472) |
 | **Mahindra & Mahindra** | `Custom Portal` | [jobs.mahindracareers.com](https://jobs.mahindracareers.com) | **543** | Direct | Chennai, Chakan | [1-Click Apply →](https://tivrin.com/companies/mahindra-and-mahindra-28781) |
 | **Liebherr IT Shared Service Centre Ibérica, S.L.** | `Custom Portal` | [liebherr.com](https://www.liebherr.com) | **513** | Direct | Pune, Bengaluru | [1-Click Apply →](https://tivrin.com/companies/liebherr-it-shared-service-centre-ib-rica-s-l-34337) |
 | **Oracle** | `Oracle / Taleo` | [eeho.fa.us2.oraclecloud.com](https://eeho.fa.us2.oraclecloud.com) | **504** | Direct | Bengaluru, Hyderabad | [1-Click Apply →](https://tivrin.com/companies/oracle-14575) |
