@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and India/APAC employers' direct career portals** (**Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS & official corporate career sites**) representing **196,683+ live open roles** — synced directly from [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**).
+Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and India/APAC employers' direct career portals** (**Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS & official corporate career sites**) representing **196,683+ live open roles** — synced directly from [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
 
 <p>
   <a href="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml"><img src="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml/badge.svg" alt="Daily Career Portals Sync" /></a>
@@ -71,6 +71,9 @@ Daily auto-updated directory of **560 verified global, remote, Gulf (GCC), and I
 - [**1-Click Autofill Extension (Chrome, Edge, Firefox, Opera)**](https://tivrin.com/extension) — Autofill Workday, Greenhouse, Lever, Ashby, and every company's careers site in 1 click ([Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) · [Download Desktop & Mobile Apps](https://tivrin.com/download)).
 - [**ATS Resume Templates & Negotiation Scripts (OSS)**](https://github.com/Tivrin/ats-resume-and-negotiation-templates) — Open-source Markdown, LaTeX & Plaintext resumes, counter-offer scripts & STAR interview guides.
 - [**AI JD Keyword Match**](https://tivrin.com/tools/jd-match) · [**ATS Resume Score**](https://tivrin.com/tools/resume-score) · [**Offer Compare**](https://tivrin.com/tools/offer-compare) · [**Salary Calculator**](https://tivrin.com/tools/salary-calculator) · [**2026 Hiring Pulse Report**](https://tivrin.com/reports/hiring-pulse-2026)
+- [**Global Visa Sponsor & Eligibility Checker**](https://tivrin.com/tools/visa-checker) — Look up US H-1B, UK Skilled Worker, and Singapore EP sponsors + 5-country eligibility.
+- [**100%-Remote Global Jobs Feed (10,700+ Roles)**](https://tivrin.com/feeds/generic-remote.xml) — Dedicated zero-auth XML feed of verified 100%-remote roles across 28 global markets.
+- **MCP Server (`tivrin-mcp-server 1.3.1`, 9 Tools):** Connect `https://tivrin.com/mcp/public` or run `npx -y github:Tivrin/tivrin-mcp-server` ([Connector Guide](https://tivrin.com/connector)).
 - [**Query Live Roles Inside Claude, ChatGPT or Cursor (Zero-Auth MCP)**](https://tivrin.com/mcp/public) — `claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public` ([MCP setup & CLI](https://github.com/Tivrin/tivrin-mcp-server) · [Connector Guide](https://tivrin.com/connector))
 
 ### For Hiring Teams & Staffing Agencies
