@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T22:19:14.810Z",
+  "updated_at": "2026-12-15T02:46:48.497Z",
   "source": "https://tivrin.com/companies",
   "total_portals": 560,
-  "total_open_roles": 205866,
-  "stated_pay_employers": 42,
+  "total_open_roles": 206630,
+  "stated_pay_employers": 40,
   "portals": [
     {
       "name": "Paytm",
@@ -156,7 +156,7 @@
       "portal_url": "https://jobs.lever.co/hevodata",
       "portal_host": "jobs.lever.co",
       "open_roles": 40,
-      "stated_pay": true,
+      "stated_pay": false,
       "hubs": "Bengaluru, Pune",
       "region": "global-remote",
       "tivrin_url": "https://tivrin.com/companies/hevo-data-3306"
@@ -522,30 +522,6 @@
       "tivrin_url": "https://tivrin.com/companies/marriott-international-14470"
     },
     {
-      "name": "Accor",
-      "slug": "accor-2266",
-      "ats": "Custom Portal",
-      "portal_url": "https://careers.accor.com",
-      "portal_host": "careers.accor.com",
-      "open_roles": 1286,
-      "stated_pay": false,
-      "hubs": "Mumbai, Bengaluru",
-      "region": "gulf-gcc",
-      "tivrin_url": "https://tivrin.com/companies/accor-2266"
-    },
-    {
-      "name": "Hilton",
-      "slug": "hilton-28783",
-      "ats": "Oracle / Taleo",
-      "portal_url": "https://efet.fa.us2.oraclecloud.com",
-      "portal_host": "efet.fa.us2.oraclecloud.com",
-      "open_roles": 464,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Gurugram",
-      "region": "gulf-gcc",
-      "tivrin_url": "https://tivrin.com/companies/hilton-28783"
-    },
-    {
       "name": "DP World",
       "slug": "dp-world-28801",
       "ats": "Oracle / Taleo",
@@ -556,6 +532,18 @@
       "hubs": "Navi Mumbai, Chennai",
       "region": "gulf-gcc",
       "tivrin_url": "https://tivrin.com/companies/dp-world-28801"
+    },
+    {
+      "name": "Ericsson",
+      "slug": "ericsson-18942",
+      "ats": "Custom Portal",
+      "portal_url": "https://jobs.ericsson.com",
+      "portal_host": "jobs.ericsson.com",
+      "open_roles": 88,
+      "stated_pay": false,
+      "hubs": "Noida, Bengaluru",
+      "region": "gulf-gcc",
+      "tivrin_url": "https://tivrin.com/companies/ericsson-18942"
     },
     {
       "name": "Roche",
@@ -587,7 +575,7 @@
       "ats": "Custom Portal",
       "portal_url": "https://careers.qatarairways.com",
       "portal_host": "careers.qatarairways.com",
-      "open_roles": 31,
+      "open_roles": 38,
       "stated_pay": false,
       "hubs": "Ahmedabad, Delhi",
       "region": "gulf-gcc",
@@ -1134,6 +1122,18 @@
       "tivrin_url": "https://tivrin.com/companies/unitedhealth-group-optum-29066"
     },
     {
+      "name": "Joya",
+      "slug": "joya-40441",
+      "ats": "Greenhouse",
+      "portal_url": "https://boards.greenhouse.io/joya",
+      "portal_host": "boards.greenhouse.io",
+      "open_roles": 212,
+      "stated_pay": false,
+      "hubs": "Joya",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/joya-40441"
+    },
+    {
       "name": "Mastercard",
       "slug": "mastercard-90",
       "ats": "Workday",
@@ -1158,16 +1158,16 @@
       "tivrin_url": "https://tivrin.com/companies/ecolab-135"
     },
     {
-      "name": "Joya",
-      "slug": "joya-40441",
+      "name": "Verkada",
+      "slug": "verkada-40315",
       "ats": "Greenhouse",
-      "portal_url": "https://boards.greenhouse.io/joya",
+      "portal_url": "https://boards.greenhouse.io/verkada",
       "portal_host": "boards.greenhouse.io",
-      "open_roles": 199,
+      "open_roles": 198,
       "stated_pay": false,
-      "hubs": "Joya",
+      "hubs": "Bay, Kolkata",
       "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/joya-40441"
+      "tivrin_url": "https://tivrin.com/companies/verkada-40315"
     },
     {
       "name": "In04 Valeo",
@@ -1180,18 +1180,6 @@
       "hubs": "Chennai, Pune",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/in04-valeo-414"
-    },
-    {
-      "name": "Verkada",
-      "slug": "verkada-40315",
-      "ats": "Greenhouse",
-      "portal_url": "https://boards.greenhouse.io/verkada",
-      "portal_host": "boards.greenhouse.io",
-      "open_roles": 196,
-      "stated_pay": false,
-      "hubs": "Bay, Kolkata",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/verkada-40315"
     },
     {
       "name": "G-Xchange",
@@ -1278,6 +1266,18 @@
       "tivrin_url": "https://tivrin.com/companies/genl-mills-125"
     },
     {
+      "name": "C6 Bank",
+      "slug": "c6-bank-39908",
+      "ats": "Greenhouse",
+      "portal_url": "https://boards.greenhouse.io/c6bank",
+      "portal_host": "boards.greenhouse.io",
+      "open_roles": 172,
+      "stated_pay": false,
+      "hubs": "Indore, Moranha",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/c6-bank-39908"
+    },
+    {
       "name": "Medtronic",
       "slug": "medtronic-74",
       "ats": "Workday",
@@ -1288,18 +1288,6 @@
       "hubs": "Hyderabad, Gurugram",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/medtronic-74"
-    },
-    {
-      "name": "C6 Bank",
-      "slug": "c6-bank-39908",
-      "ats": "Greenhouse",
-      "portal_url": "https://boards.greenhouse.io/c6bank",
-      "portal_host": "boards.greenhouse.io",
-      "open_roles": 171,
-      "stated_pay": false,
-      "hubs": "Indore, Moranha",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/c6-bank-39908"
     },
     {
       "name": "Dentsu Global Services",
@@ -1619,7 +1607,7 @@
       "ats": "Workday",
       "portal_url": "https://gsk.wd5.myworkdayjobs.com",
       "portal_host": "gsk.wd5.myworkdayjobs.com",
-      "open_roles": 118,
+      "open_roles": 119,
       "stated_pay": false,
       "hubs": "Bengaluru, Hyderabad",
       "region": "global-ats",
@@ -1648,18 +1636,6 @@
       "hubs": "Bengaluru, Mumbai",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/ind-2025-takeda-biopharmaceuticals-472"
-    },
-    {
-      "name": "The Cigna Group",
-      "slug": "the-cigna-group-17554",
-      "ats": "Custom Portal",
-      "portal_url": "https://jobs.thecignagroup.com",
-      "portal_host": "jobs.thecignagroup.com",
-      "open_roles": 116,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Hyderabad",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/the-cigna-group-17554"
     },
     {
       "name": "MSD",
@@ -2020,18 +1996,6 @@
       "hubs": "Bengaluru, Pune",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/philips-76"
-    },
-    {
-      "name": "Ericsson",
-      "slug": "ericsson-18942",
-      "ats": "Custom Portal",
-      "portal_url": "https://jobs.ericsson.com",
-      "portal_host": "jobs.ericsson.com",
-      "open_roles": 88,
-      "stated_pay": false,
-      "hubs": "Noida, Bengaluru",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/ericsson-18942"
     },
     {
       "name": "AstraZeneca",
@@ -2634,18 +2598,6 @@
       "tivrin_url": "https://tivrin.com/companies/gia-gemological-institute-of-america-35361"
     },
     {
-      "name": "Labcorp",
-      "slug": "labcorp-177",
-      "ats": "Workday",
-      "portal_url": "https://labcorp.wd1.myworkdayjobs.com",
-      "portal_host": "labcorp.wd1.myworkdayjobs.com",
-      "open_roles": 55,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Mumbai",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/labcorp-177"
-    },
-    {
       "name": "Signify Netherlands B.V.",
       "slug": "signify-netherlands-b-v-34426",
       "ats": "Custom Portal",
@@ -2754,6 +2706,18 @@
       "tivrin_url": "https://tivrin.com/companies/insurity-india-397"
     },
     {
+      "name": "Labcorp",
+      "slug": "labcorp-177",
+      "ats": "Workday",
+      "portal_url": "https://labcorp.wd1.myworkdayjobs.com",
+      "portal_host": "labcorp.wd1.myworkdayjobs.com",
+      "open_roles": 52,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Mumbai",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/labcorp-177"
+    },
+    {
       "name": "Albemarle",
       "slug": "albemarle-28863",
       "ats": "Workday",
@@ -2857,7 +2821,7 @@
       "portal_host": "bristolmyerssquibb.wd5.myworkdayjobs.com",
       "open_roles": 50,
       "stated_pay": false,
-      "hubs": "Hyderabad, Delhi",
+      "hubs": "Hyderabad, Mumbai",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/bristol-myers-squibb-86"
     },
@@ -3174,18 +3138,6 @@
       "tivrin_url": "https://tivrin.com/companies/kone-elevator-india-p-ltd-166"
     },
     {
-      "name": "ApplyBoard",
-      "slug": "applyboard-186",
-      "ats": "Workday",
-      "portal_url": "https://applyboard.wd3.myworkdayjobs.com",
-      "portal_host": "applyboard.wd3.myworkdayjobs.com",
-      "open_roles": 43,
-      "stated_pay": false,
-      "hubs": "Gurugram, Ahmedabad",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/applyboard-186"
-    },
-    {
       "name": "VML/WPP Enterprise Solutions",
       "slug": "vml-wpp-enterprise-solutions-401",
       "ats": "Greenhouse",
@@ -3256,6 +3208,18 @@
       "hubs": "Bengaluru, Pune",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/lnw-india-solutions-628"
+    },
+    {
+      "name": "ApplyBoard",
+      "slug": "applyboard-186",
+      "ats": "Workday",
+      "portal_url": "https://applyboard.wd3.myworkdayjobs.com",
+      "portal_host": "applyboard.wd3.myworkdayjobs.com",
+      "open_roles": 42,
+      "stated_pay": false,
+      "hubs": "Gurugram, Ahmedabad",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/applyboard-186"
     },
     {
       "name": "Millennium",
@@ -3474,6 +3438,42 @@
       "tivrin_url": "https://tivrin.com/companies/atotech-global-services-181"
     },
     {
+      "name": "Oliver - Apac",
+      "slug": "oliver-apac-445",
+      "ats": "Greenhouse",
+      "portal_url": "https://boards.greenhouse.io/oliverseapac",
+      "portal_host": "boards.greenhouse.io",
+      "open_roles": 38,
+      "stated_pay": false,
+      "hubs": "Mumbai, Gurugram",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/oliver-apac-445"
+    },
+    {
+      "name": "First Advantage Global Operating Center (GOC)",
+      "slug": "first-advantage-global-operating-center-goc-710",
+      "ats": "Workday",
+      "portal_url": "https://firstadvantage.wd5.myworkdayjobs.com",
+      "portal_host": "firstadvantage.wd5.myworkdayjobs.com",
+      "open_roles": 38,
+      "stated_pay": false,
+      "hubs": "Bengaluru…",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/first-advantage-global-operating-center-goc-710"
+    },
+    {
+      "name": "Reliance Jio",
+      "slug": "reliance-jio-29065",
+      "ats": "Custom Portal",
+      "portal_url": "https://careers.jio.com",
+      "portal_host": "careers.jio.com",
+      "open_roles": 18345,
+      "stated_pay": false,
+      "hubs": "Mumbai, Delhi",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/reliance-jio-29065"
+    },
+    {
       "name": "Muthoot Fincorp",
       "slug": "muthoot-fincorp-33791",
       "ats": "Custom Portal",
@@ -3486,24 +3486,12 @@
       "tivrin_url": "https://tivrin.com/companies/muthoot-fincorp-33791"
     },
     {
-      "name": "Reliance Jio",
-      "slug": "reliance-jio-29065",
-      "ats": "Custom Portal",
-      "portal_url": "https://careers.jio.com",
-      "portal_host": "careers.jio.com",
-      "open_roles": 17993,
-      "stated_pay": false,
-      "hubs": "Mumbai, Delhi",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/reliance-jio-29065"
-    },
-    {
       "name": "HCLTech",
       "slug": "hcltech-14463",
       "ats": "Custom Portal",
       "portal_url": "https://careers.hcltech.com",
       "portal_host": "careers.hcltech.com",
-      "open_roles": 14418,
+      "open_roles": 14772,
       "stated_pay": false,
       "hubs": "Noida, Bengaluru",
       "region": "enterprise-apac",
@@ -3527,7 +3515,7 @@
       "ats": "Custom Portal",
       "portal_url": "https://axisbank.ripplehire.com",
       "portal_host": "axisbank.ripplehire.com",
-      "open_roles": 9863,
+      "open_roles": 9866,
       "stated_pay": false,
       "hubs": "Mumbai, Bengaluru",
       "region": "enterprise-apac",
@@ -3539,7 +3527,7 @@
       "ats": "Custom Portal",
       "portal_url": "https://careers.ey.com",
       "portal_host": "careers.ey.com",
-      "open_roles": 7014,
+      "open_roles": 7015,
       "stated_pay": false,
       "hubs": "Bengaluru, Chennai",
       "region": "enterprise-apac",
@@ -3676,6 +3664,18 @@
       "hubs": "Delhi, Mumbai",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/fortis-career-34073"
+    },
+    {
+      "name": "Accor",
+      "slug": "accor-2266",
+      "ats": "Custom Portal",
+      "portal_url": "https://careers.accor.com",
+      "portal_host": "careers.accor.com",
+      "open_roles": 1285,
+      "stated_pay": false,
+      "hubs": "Mumbai, Bengaluru",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/accor-2266"
     },
     {
       "name": "Quest Global",
@@ -3930,6 +3930,18 @@
       "tivrin_url": "https://tivrin.com/companies/qualcomm-14481"
     },
     {
+      "name": "Liebherr IT Shared Service Centre Ibérica, S.L.",
+      "slug": "liebherr-it-shared-service-centre-ib-rica-s-l-34337",
+      "ats": "Custom Portal",
+      "portal_url": "https://www.liebherr.com",
+      "portal_host": "www.liebherr.com",
+      "open_roles": 541,
+      "stated_pay": false,
+      "hubs": "Pune, Bengaluru",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/liebherr-it-shared-service-centre-ib-rica-s-l-34337"
+    },
+    {
       "name": "Birlasoft",
       "slug": "birlasoft-14475",
       "ats": "Custom Portal",
@@ -3940,18 +3952,6 @@
       "hubs": "Hinjawadi, Bengaluru",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/birlasoft-14475"
-    },
-    {
-      "name": "Liebherr IT Shared Service Centre Ibérica, S.L.",
-      "slug": "liebherr-it-shared-service-centre-ib-rica-s-l-34337",
-      "ats": "Custom Portal",
-      "portal_url": "https://www.liebherr.com",
-      "portal_host": "www.liebherr.com",
-      "open_roles": 513,
-      "stated_pay": false,
-      "hubs": "Pune, Bengaluru",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/liebherr-it-shared-service-centre-ib-rica-s-l-34337"
     },
     {
       "name": "JMR Enterprises",
@@ -3976,6 +3976,18 @@
       "hubs": "Bengaluru, Chennai",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/societe-generale-31123"
+    },
+    {
+      "name": "Hilton",
+      "slug": "hilton-28783",
+      "ats": "Oracle / Taleo",
+      "portal_url": "https://efet.fa.us2.oraclecloud.com",
+      "portal_host": "efet.fa.us2.oraclecloud.com",
+      "open_roles": 464,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Gurugram",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/hilton-28783"
     },
     {
       "name": "Bajaj Auto",
@@ -4602,6 +4614,18 @@
       "tivrin_url": "https://tivrin.com/companies/altimetrik-14630"
     },
     {
+      "name": "Mercedes-Benz AG",
+      "slug": "mercedes-benz-ag-28677",
+      "ats": "Custom Portal",
+      "portal_url": "https://jobs.mercedes-benz.com",
+      "portal_host": "jobs.mercedes-benz.com",
+      "open_roles": 173,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Pune",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/mercedes-benz-ag-28677"
+    },
+    {
       "name": "Infineon",
       "slug": "infineon-14631",
       "ats": "Custom Portal",
@@ -4636,18 +4660,6 @@
       "hubs": "Pune, Phaltan",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/cummins-28794"
-    },
-    {
-      "name": "Mercedes-Benz AG",
-      "slug": "mercedes-benz-ag-28677",
-      "ats": "Custom Portal",
-      "portal_url": "https://jobs.mercedes-benz.com",
-      "portal_host": "jobs.mercedes-benz.com",
-      "open_roles": 169,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Pune",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/mercedes-benz-ag-28677"
     },
     {
       "name": "Tata Motors",
@@ -4691,7 +4703,7 @@
       "ats": "Custom Portal",
       "portal_url": "https://careers.pageuppeople.com",
       "portal_host": "careers.pageuppeople.com",
-      "open_roles": 160,
+      "open_roles": 159,
       "stated_pay": false,
       "hubs": "Ladakh, Solan",
       "region": "enterprise-apac",
@@ -4800,7 +4812,7 @@
       "portal_url": "https://jobs.bunge.com",
       "portal_host": "jobs.bunge.com",
       "open_roles": 149,
-      "stated_pay": true,
+      "stated_pay": false,
       "hubs": "Punjab, Rajpura",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/bunge-28796"
@@ -4878,6 +4890,18 @@
       "tivrin_url": "https://tivrin.com/companies/danaher-14839"
     },
     {
+      "name": "Sperton Global AS",
+      "slug": "sperton-global-as-21153",
+      "ats": "Custom Portal",
+      "portal_url": "https://career.sperton.com",
+      "portal_host": "career.sperton.com",
+      "open_roles": 138,
+      "stated_pay": true,
+      "hubs": "Navi Mumbai, Mumbai",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/sperton-global-as-21153"
+    },
+    {
       "name": "EnthuZiastic",
       "slug": "enthuziastic-28689",
       "ats": "Custom Portal",
@@ -4926,16 +4950,16 @@
       "tivrin_url": "https://tivrin.com/companies/trinet-34083"
     },
     {
-      "name": "Sperton Global AS",
-      "slug": "sperton-global-as-21153",
-      "ats": "Custom Portal",
-      "portal_url": "https://career.sperton.com",
-      "portal_host": "career.sperton.com",
-      "open_roles": 133,
-      "stated_pay": true,
-      "hubs": "Navi Mumbai, Mumbai",
+      "name": "Koch",
+      "slug": "koch-34910",
+      "ats": "Enterprise ATS",
+      "portal_url": "https://koch.avature.net",
+      "portal_host": "koch.avature.net",
+      "open_roles": 131,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Navi Mumbai",
       "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/sperton-global-as-21153"
+      "tivrin_url": "https://tivrin.com/companies/koch-34910"
     },
     {
       "name": "Black Box Careers",
@@ -4948,18 +4972,6 @@
       "hubs": "Bengaluru, Mumbai",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/black-box-careers-34010"
-    },
-    {
-      "name": "Koch",
-      "slug": "koch-34910",
-      "ats": "Enterprise ATS",
-      "portal_url": "https://koch.avature.net",
-      "portal_host": "koch.avature.net",
-      "open_roles": 129,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Navi Mumbai",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/koch-34910"
     },
     {
       "name": "ExxonMobil",
@@ -5164,6 +5176,18 @@
       "hubs": "Indore",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/cyber-infrastructure-cis-14400"
+    },
+    {
+      "name": "The Cigna Group",
+      "slug": "the-cigna-group-17554",
+      "ats": "Custom Portal",
+      "portal_url": "https://jobs.thecignagroup.com",
+      "portal_host": "jobs.thecignagroup.com",
+      "open_roles": 116,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Hyderabad",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/the-cigna-group-17554"
     },
     {
       "name": "Takeda Pharmaceutical",
@@ -5442,18 +5466,6 @@
       "tivrin_url": "https://tivrin.com/companies/nuvoco-vistas-28806"
     },
     {
-      "name": "Bain & Company",
-      "slug": "bain-and-company-35001",
-      "ats": "Custom Portal",
-      "portal_url": "https://careers.bain.com",
-      "portal_host": "careers.bain.com",
-      "open_roles": 95,
-      "stated_pay": false,
-      "hubs": "Delhi, Bengaluru",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/bain-and-company-35001"
-    },
-    {
       "name": "Providence India",
       "slug": "providence-india-33667",
       "ats": "Custom Portal",
@@ -5464,6 +5476,18 @@
       "hubs": "Hyderabad",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/providence-india-33667"
+    },
+    {
+      "name": "Bain & Company",
+      "slug": "bain-and-company-35001",
+      "ats": "Custom Portal",
+      "portal_url": "https://careers.bain.com",
+      "portal_host": "careers.bain.com",
+      "open_roles": 94,
+      "stated_pay": false,
+      "hubs": "Delhi, Bengaluru",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/bain-and-company-35001"
     },
     {
       "name": "FyerX",
@@ -5490,18 +5514,6 @@
       "tivrin_url": "https://tivrin.com/companies/legrand-group-opportunities-join-us-34081"
     },
     {
-      "name": "Gokilambal Schools",
-      "slug": "gokilambal-schools-14856",
-      "ats": "Custom Portal",
-      "portal_url": "https://www.findteacherpost.com",
-      "portal_host": "www.findteacherpost.com",
-      "open_roles": 92,
-      "stated_pay": true,
-      "hubs": "Ariyalur, Ranipet",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/gokilambal-schools-14856"
-    },
-    {
       "name": "MetLife",
       "slug": "metlife-29212",
       "ats": "Custom Portal",
@@ -5524,6 +5536,18 @@
       "hubs": "Bengaluru, Mumbai",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/merck-kgaa-milliporesigma-emd-33662"
+    },
+    {
+      "name": "Gokilambal Schools",
+      "slug": "gokilambal-schools-14856",
+      "ats": "Custom Portal",
+      "portal_url": "https://www.findteacherpost.com",
+      "portal_host": "www.findteacherpost.com",
+      "open_roles": 90,
+      "stated_pay": true,
+      "hubs": "Ariyalur, Ranipet",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/gokilambal-schools-14856"
     },
     {
       "name": "DTCC",
@@ -6652,30 +6676,6 @@
       "hubs": "Mumbai, Bengaluru",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/four-seasons-hotels-34664"
-    },
-    {
-      "name": "Oliver - Apac",
-      "slug": "oliver-apac-445",
-      "ats": "Greenhouse",
-      "portal_url": "https://boards.greenhouse.io/oliverseapac",
-      "portal_host": "boards.greenhouse.io",
-      "open_roles": 38,
-      "stated_pay": false,
-      "hubs": "Mumbai, Gurugram",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/oliver-apac-445"
-    },
-    {
-      "name": "First Advantage Global Operating Center (GOC)",
-      "slug": "first-advantage-global-operating-center-goc-710",
-      "ats": "Workday",
-      "portal_url": "https://firstadvantage.wd5.myworkdayjobs.com",
-      "portal_host": "firstadvantage.wd5.myworkdayjobs.com",
-      "open_roles": 38,
-      "stated_pay": false,
-      "hubs": "Bengaluru…",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/first-advantage-global-operating-center-goc-710"
     },
     {
       "name": "Carrier",
