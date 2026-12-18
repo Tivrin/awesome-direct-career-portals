@@ -1,6 +1,7 @@
 category,company,ats_platform,direct_career_portal,open_roles,stated_pay,primary_hubs,tivrin_apply_url
 global-remote,Paytm,Lever,https://jobs.lever.co/paytm,1436,Yes,"Noida, Bengaluru · Remote",https://tivrin.com/companies/paytm-64
 global-remote,RTX,Custom Portal,https://careers.rtx.com,1172,Direct,"Bengaluru, Hyderabad · Remote",https://tivrin.com/companies/rtx-34437
+global-remote,Gallagher,Enterprise ATS,https://ajg.jibeapply.com,250,Direct,"Bengaluru, Pune · Remote",https://tivrin.com/companies/gallagher-31122
 global-remote,Boxlunch,Lever,https://jobs.lever.co/boxlunch,240,Direct,"Goa, Odisha",https://tivrin.com/companies/boxlunch-46342
 global-remote,Brillio,Lever,https://jobs.lever.co/brillio-2,162,Direct,"Bengaluru, Pune",https://tivrin.com/companies/brillio-2813
 global-remote,LILT,Ashby,https://jobs.ashbyhq.com/lilt-production,158,Direct,Global / Multi-Hub,https://tivrin.com/companies/lilt-production-2265
@@ -40,15 +41,11 @@ global-remote,Zapier,Ashby,https://jobs.ashbyhq.com/zapier,1,Direct,Global / Mul
 global-remote,TRM Labs,Ashby,https://jobs.ashbyhq.com/trm-labs,1,Direct,Delhi · Remote,https://tivrin.com/companies/trm-labs-2706
 gulf-gcc,Hyatt,Oracle / Taleo,https://hyatt.taleo.net,3731,Direct,"Jaipur, Gurugram",https://tivrin.com/companies/hyatt-31120
 gulf-gcc,Aster DM Healthcare,Oracle / Taleo,https://hcdtgccprod-iayeqy.fa.ocs.oraclecloud.com,2629,Direct,"Karnataka, Kochi",https://tivrin.com/companies/aster-dm-healthcare-29067
-gulf-gcc,Larsen & Toubro,Custom Portal,https://larsentoubrocareers.peoplestrong.com,2469,Direct,"Mumbai, Chennai",https://tivrin.com/companies/larsen-and-toubro-14467
-gulf-gcc,Marriott International,Oracle / Taleo,https://ejwl.fa.us2.oraclecloud.com,1790,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/marriott-international-14470
-gulf-gcc,NTT Data,Custom Portal,https://careers.nttdata.com,822,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/ntt-data-28780
-gulf-gcc,Schneider Electric,Enterprise ATS,https://se.jibeapply.com,771,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/schneider-electric-31118
-gulf-gcc,QualityKiosk Technologies,Custom Portal,https://careers-qualitykiosk.peoplestrong.com,363,Direct,"Navi Mumbai, Mumbai",https://tivrin.com/companies/qualitykiosk-technologies-14521
-gulf-gcc,Apple,Custom Portal,https://jobs.apple.com,185,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/apple-28793
+gulf-gcc,DHL Group,Custom Portal,https://careers.dhl.com,379,Direct,"Chennai, Mumbai",https://tivrin.com/companies/dhl-group-14615
 gulf-gcc,DP World,Oracle / Taleo,https://ehpv.fa.em2.oraclecloud.com,154,Direct,"Navi Mumbai, Chennai",https://tivrin.com/companies/dp-world-28801
 gulf-gcc,Databricks,Greenhouse,https://boards.greenhouse.io/databricks,61,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/databricks-72
 gulf-gcc,Qatar Airways,Custom Portal,https://careers.qatarairways.com,38,Direct,"Ahmedabad, Delhi",https://tivrin.com/companies/qatar-airways-28451
+gulf-gcc,Four Seasons Hotels,Custom Portal,https://careers.fourseasons.com,8,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/four-seasons-hotels-34664
 global-ats,IBM,Custom Portal,https://www-api.ibm.com,3274,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/ibm-28779
 global-ats,Accenture,Workday,https://accenture.wd103.myworkdayjobs.com,2935,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/accenture-53
 global-ats,EXL,Oracle / Taleo,https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com,2143,Direct,"Noida, Gurugram",https://tivrin.com/companies/exl-14469
@@ -97,6 +94,7 @@ global-ats,IN62 NXP India Pvt. Ltd. - Noida,Workday,https://nxp.wd3.myworkdayjob
 global-ats,UnitedHealth Group (Optum),Custom Portal,https://careers.unitedhealthgroup.com,212,Direct,"Hyderabad, Bengaluru",https://tivrin.com/companies/unitedhealth-group-optum-29066
 global-ats,Joya,Greenhouse,https://boards.greenhouse.io/joya,212,Direct,Joya,https://tivrin.com/companies/joya-40441
 global-ats,Mastercard,Workday,https://mastercard.wd1.myworkdayjobs.com,208,Direct,"Pune, Gurugram",https://tivrin.com/companies/mastercard-90
+global-ats,Microsoft,Custom Portal,https://apply.careers.microsoft.com,207,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/microsoft-14626
 global-ats,Ecolab,Workday,https://ecolab.wd1.myworkdayjobs.com,201,Direct,"Bengaluru, Pune",https://tivrin.com/companies/ecolab-135
 global-ats,Verkada,Greenhouse,https://boards.greenhouse.io/verkada,198,Direct,"Bay, Kolkata",https://tivrin.com/companies/verkada-40315
 global-ats,In04 Valeo,Workday,https://valeo.wd3.myworkdayjobs.com,196,Direct,"Chennai, Pune",https://tivrin.com/companies/in04-valeo-414
@@ -139,6 +137,7 @@ global-ats,Adobe,Workday,https://adobe.wd5.myworkdayjobs.com,121,Direct,"Bengalu
 global-ats,GSK,Workday,https://gsk.wd5.myworkdayjobs.com,118,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/gsk-62
 global-ats,IN1 Cigna Health Solutions,Workday,https://cigna.wd5.myworkdayjobs.com,118,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/in1-cigna-health-solutions-474
 global-ats,IND - 2025 Takeda Biopharmaceuticals,Workday,https://takeda.wd502.myworkdayjobs.com,117,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/ind-2025-takeda-biopharmaceuticals-472
+global-ats,ARM,Custom Portal,https://careers.arm.com,116,Direct,"Bengaluru, Noida",https://tivrin.com/companies/arm-14865
 global-ats,MSD,Workday,https://msd.wd5.myworkdayjobs.com,115,Direct,"Hyderabad, Pune",https://tivrin.com/companies/msd-584
 global-ats,Wells Fargo,Workday,https://wf.wd1.myworkdayjobs.com,115,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/wells-fargo-77
 global-ats,Revantage,Workday,https://revantage.wd1.myworkdayjobs.com,114,Direct,"Bengaluru, Gurugram",https://tivrin.com/companies/revantage-28810
@@ -155,7 +154,6 @@ global-ats,PUMA Sports,Workday,https://puma.wd502.myworkdayjobs.com,103,Direct,"
 global-ats,Concentrix Daksh Services,Workday,https://cnx.wd1.myworkdayjobs.com,102,Direct,"Gurugram, Bengaluru",https://tivrin.com/companies/concentrix-daksh-services-146
 global-ats,Teradata,Custom Portal,https://careers.teradata.com,102,Direct,"Hyderabad, Pune",https://tivrin.com/companies/teradata-29070
 global-ats,ZIND Zillow,Workday,https://zillow.wd5.myworkdayjobs.com,101,Direct,Bengaluru,https://tivrin.com/companies/zind-zillow-495
-global-ats,Cargill,Custom Portal,https://jobs.cargill.com,100,Direct,"Bengaluru, Gurugram",https://tivrin.com/companies/cargill-28818
 global-ats,VISCO Information Technology Services,Workday,https://vanguard.wd5.myworkdayjobs.com,98,Direct,Hyderabad,https://tivrin.com/companies/visco-information-technology-services-528
 global-ats,Morgan Stanley,Eightfold,https://morganstanley.eightfold.ai,98,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/morgan-stanley-19133
 global-ats,Solventum (KCI),Workday,https://healthcare.wd1.myworkdayjobs.com,97,Direct,Bengaluru,https://tivrin.com/companies/solventum-kci-28981
@@ -173,6 +171,7 @@ global-ats,Myhrabc,Workday,https://myhrabc.wd5.myworkdayjobs.com,91,Direct,"Pune
 global-ats,Hartford Global Services,Workday,https://thehartford.wd5.myworkdayjobs.com,91,Direct,Hyderabad,https://tivrin.com/companies/hartford-global-services-545
 global-ats,Philips,Workday,https://philips.wd3.myworkdayjobs.com,91,Direct,"Bengaluru, Pune",https://tivrin.com/companies/philips-76
 global-ats,MongoDB,Greenhouse,https://boards.greenhouse.io/mongodb,87,Direct,"Gurugram, Bengaluru",https://tivrin.com/companies/mongodb-393
+global-ats,PUMA,Custom Portal,https://about.puma.com,87,Direct,"Pune, Bengaluru",https://tivrin.com/companies/puma-28633
 global-ats,Unisys India (Private) LTD-UGS Bangalore,Workday,https://unisys.wd5.myworkdayjobs.com,86,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/unisys-india-private-ltd-ugs-bangalore-496
 global-ats,Huron,Workday,https://huron.wd1.myworkdayjobs.com,85,Direct,"Bengaluru, Chennai",https://tivrin.com/companies/huron-145
 global-ats,NIKE,Workday,https://nike.wd1.myworkdayjobs.com,85,Direct,"Karnataka, Murthal",https://tivrin.com/companies/nike-153
@@ -230,7 +229,6 @@ global-ats,Blackbaud,Workday,https://blackbaud.wd1.myworkdayjobs.com,53,Direct,H
 global-ats,Lloyds Offshore Global Services,Workday,https://lbg.wd3.myworkdayjobs.com,53,Direct,Hyderabad,https://tivrin.com/companies/lloyds-offshore-global-services-169
 global-ats,Fedex,Workday,https://fedex.wd1.myworkdayjobs.com,53,Direct,"Mumbai, Hyderabad",https://tivrin.com/companies/fedex-173
 global-ats,Insurity India,Greenhouse,https://boards.greenhouse.io/insurityindia,53,Direct,Noida,https://tivrin.com/companies/insurity-india-397
-global-ats,Labcorp,Workday,https://labcorp.wd1.myworkdayjobs.com,52,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/labcorp-177
 global-ats,Albemarle,Workday,https://albemarle.wd5.myworkdayjobs.com,52,Direct,Bengaluru,https://tivrin.com/companies/albemarle-28863
 global-ats,SpaceX Global,Greenhouse,https://boards.greenhouse.io/spacexglobal,52,Direct,"Odisha, Goa",https://tivrin.com/companies/spacex-global-764
 global-ats,NatWest Group,Workday,https://rbs.wd3.myworkdayjobs.com,52,Direct,"Bengaluru, Gurugram",https://tivrin.com/companies/natwest-group-28841
@@ -251,6 +249,7 @@ global-ats,Tipse,Workday,https://internationalschools.wd3.myworkdayjobs.com,48,D
 global-ats,F5 Networks Innovation SEZ Private Limited (India),Workday,https://ffive.wd5.myworkdayjobs.com,48,Direct,"Hyderabad, Bengaluru",https://tivrin.com/companies/f5-networks-innovation-sez-private-limited-india-644
 global-ats,Haleon India Consumer Health,Workday,https://gsknch.wd3.myworkdayjobs.com,48,Direct,"Bengaluru, Gurugram",https://tivrin.com/companies/haleon-india-consumer-health-161
 global-ats,Motorolasolutions,Workday,https://motorolasolutions.wd5.myworkdayjobs.com,48,Direct,"Bengaluru, Gurugram",https://tivrin.com/companies/motorolasolutions-598
+global-ats,Labcorp,Workday,https://labcorp.wd1.myworkdayjobs.com,47,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/labcorp-177
 global-ats,Saks OFF 5TH,Workday,https://mywdhr.wd1.myworkdayjobs.com,47,Direct,Bengaluru,https://tivrin.com/companies/saks-off-5th-30713
 global-ats,BlackRock,Workday,https://blackrock.wd1.myworkdayjobs.com,46,Direct,"Mumbai, Gurugram",https://tivrin.com/companies/blackrock-89
 global-ats,NAB,Workday,https://nab.wd3.myworkdayjobs.com,46,Direct,"Gurugram, Bengaluru",https://tivrin.com/companies/nab-30671
@@ -287,8 +286,6 @@ global-ats,SLB,Eightfold,https://slb.eightfold.ai,40,Direct,"Navi Mumbai, Kakina
 global-ats,Atotech Global Services,Workday,https://mksinst.wd1.myworkdayjobs.com,40,Direct,"Bengaluru, Whitefield",https://tivrin.com/companies/atotech-global-services-181
 global-ats,Rubrik,Greenhouse,https://boards.greenhouse.io/rubrik,39,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/rubrik-87
 global-ats,Cloudflare,Greenhouse,https://boards.greenhouse.io/cloudflare,39,Direct,"Amber, Bengaluru",https://tivrin.com/companies/cloudflare-464
-global-ats,Vishay Components,Workday,https://vishay.wd3.myworkdayjobs.com,39,Direct,"Mumbai, Loni",https://tivrin.com/companies/as035-vishay-components-616
-global-ats,Samsung India Electronics,Workday,https://sec.wd3.myworkdayjobs.com,39,Direct,"Bengaluru, Noida",https://tivrin.com/companies/samsung-india-electronics-688
 enterprise-apac,Reliance Jio,Custom Portal,https://careers.jio.com,18167,Direct,"Mumbai, Delhi",https://tivrin.com/companies/reliance-jio-29065
 enterprise-apac,Muthoot Fincorp,Custom Portal,https://mpgcareers.peoplestrong.com,18144,Direct,"Telangana, Hyderabad",https://tivrin.com/companies/muthoot-fincorp-33791
 enterprise-apac,HCLTech,Custom Portal,https://careers.hcltech.com,14843,Direct,"Noida, Bengaluru",https://tivrin.com/companies/hcltech-14463
@@ -297,8 +294,10 @@ enterprise-apac,Axis Bank,Custom Portal,https://axisbank.ripplehire.com,9867,Dir
 enterprise-apac,EY,Custom Portal,https://careers.ey.com,7015,Direct,"Bengaluru, Chennai",https://tivrin.com/companies/ey-14466
 enterprise-apac,Marriott,Custom Portal,https://careers.marriott.com,3904,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/marriott-34323
 enterprise-apac,Deloitte India,Custom Portal,https://southasiacareers.deloitte.com,2529,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/deloitte-india-29080
+enterprise-apac,Larsen & Toubro,Custom Portal,https://larsentoubrocareers.peoplestrong.com,2469,Direct,"Mumbai, Chennai",https://tivrin.com/companies/larsen-and-toubro-14467
 enterprise-apac,Amazon,Custom Portal,https://www.amazon.jobs,2136,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/amazon-28778
 enterprise-apac,HDFC ERGO General Insurance,Custom Portal,https://hdfcergocareers.peoplestrong.com,1939,Direct,"Mumbai, Delhi",https://tivrin.com/companies/hdfc-ergo-general-insurance-33792
+enterprise-apac,Marriott International,Oracle / Taleo,https://ejwl.fa.us2.oraclecloud.com,1772,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/marriott-international-14470
 enterprise-apac,Startek,Oracle / Taleo,https://fa-evuf-saasfaprod1.fa.ocs.oraclecloud.com,1478,Direct,"Noida, Bengaluru",https://tivrin.com/companies/startek-14471
 enterprise-apac,IDFC FIRST Bank,Custom Portal,https://careers.idfcfirst.bank.in,1454,Yes,"Mumbai, Bengaluru",https://tivrin.com/companies/idfc-first-bank-29059
 enterprise-apac,Aditya Birla Group,Custom Portal,https://abgcareers.peoplestrong.com,1412,Yes,"Thane, Mumbai",https://tivrin.com/companies/aditya-birla-group-14468
@@ -311,7 +310,9 @@ enterprise-apac,Finova Capital,Custom Portal,https://career.hrone.cloud,1092,Yes
 enterprise-apac,UST,Custom Portal,https://usource.ripplehire.com,942,Direct,"Bengaluru, Thiruvananthapuram",https://tivrin.com/companies/ust-14478
 enterprise-apac,IHCL (Taj Hotels),Custom Portal,https://careers.ihcltata.com,849,Direct,"Mumbai, Delhi",https://tivrin.com/companies/ihcl-taj-hotels-28917
 enterprise-apac,Omega Healthcare,Oracle / Taleo,https://fa-equm-saasfaprod1.fa.ocs.oraclecloud.com,824,Direct,"Chennai, Bengaluru",https://tivrin.com/companies/omega-healthcare-29061
-enterprise-apac,Deloitte USI (US-India offices),Custom Portal,https://usijobs.deloitte.com,761,Direct,"Hyderabad, Bengaluru",https://tivrin.com/companies/deloitte-usi-us-india-offices-29160
+enterprise-apac,NTT Data,Custom Portal,https://careers.nttdata.com,822,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/ntt-data-28780
+enterprise-apac,Schneider Electric,Enterprise ATS,https://se.jibeapply.com,771,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/schneider-electric-31118
+enterprise-apac,Deloitte USI (US-India offices),Custom Portal,https://usijobs.deloitte.com,760,Direct,"Hyderabad, Bengaluru",https://tivrin.com/companies/deloitte-usi-us-india-offices-29160
 enterprise-apac,NTT DATA Services,Custom Portal,https://careers-inc.nttdata.com,710,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/ntt-data-services-33661
 enterprise-apac,Havells,Oracle / Taleo,https://iabgcp.fa.ocs.oraclecloud.com,704,Direct,"Maharashtra, Telangana",https://tivrin.com/companies/havells-29062
 enterprise-apac,Godrej Industries Group,Custom Portal,https://careers.godrejindustries.com,694,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/godrej-industries-group-29063
@@ -329,9 +330,9 @@ enterprise-apac,Hilton,Oracle / Taleo,https://efet.fa.us2.oraclecloud.com,464,Di
 enterprise-apac,Bajaj Auto,Custom Portal,https://careers.bajajauto.com,464,Direct,"Pune, Maharashtra",https://tivrin.com/companies/bajaj-auto-14522
 enterprise-apac,Conduent,Custom Portal,https://careers.conduent.com,414,Direct,"Bengaluru, Noida",https://tivrin.com/companies/conduent-28795
 enterprise-apac,Orange Business,Custom Portal,https://orange.jobs,410,Direct,"Gurugram, Navi Mumbai",https://tivrin.com/companies/orange-business-2548
-enterprise-apac,PepsiCo,Custom Portal,https://www.pepsicojobs.com,380,Direct,"Hyderabad, Gurugram",https://tivrin.com/companies/pepsico-31125
-enterprise-apac,DHL Group,Custom Portal,https://careers.dhl.com,379,Direct,"Chennai, Mumbai",https://tivrin.com/companies/dhl-group-14615
+enterprise-apac,PepsiCo,Custom Portal,https://www.pepsicojobs.com,379,Direct,"Hyderabad, Gurugram",https://tivrin.com/companies/pepsico-31125
 enterprise-apac,Apollo Hospitals,Custom Portal,https://careers-myhr-apollo.peoplestrong.com,369,Direct,"Chennai, Bengaluru",https://tivrin.com/companies/apollo-hospitals-14612
+enterprise-apac,QualityKiosk Technologies,Custom Portal,https://careers-qualitykiosk.peoplestrong.com,363,Direct,"Navi Mumbai, Mumbai",https://tivrin.com/companies/qualitykiosk-technologies-14521
 enterprise-apac,Essar Career Site,Oracle / Taleo,https://ekjy.fa.em2.oraclecloud.com,359,Direct,"Mumbai, Salaya",https://tivrin.com/companies/essar-career-site-34005
 enterprise-apac,eClerx,Oracle / Taleo,https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com,359,Direct,"Mumbai, Pune",https://tivrin.com/companies/eclerx-28785
 enterprise-apac,Bahwan CyberTek,Custom Portal,https://bahwancybertek.ripplehire.com,358,Direct,"Chennai, Mumbai",https://tivrin.com/companies/bahwan-cybertek-14586
@@ -347,12 +348,11 @@ enterprise-apac,Havas,Custom Portal,https://wd3.myworkdaysite.com,285,Direct,"Be
 enterprise-apac,Nomura,Custom Portal,https://careers.nomura.com,279,Direct,"Mumbai, Gurugram",https://tivrin.com/companies/nomura-14599
 enterprise-apac,MomKidCare,Custom Portal,https://www.momkidcare.com,269,Yes,Delhi,https://tivrin.com/companies/momkidcare-35077
 enterprise-apac,Google,Custom Portal,https://www.google.com,266,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/google-28789
-enterprise-apac,Thermo Fisher Scientific,Custom Portal,https://jobs.thermofisher.com,265,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/thermo-fisher-scientific-14593
 enterprise-apac,TE Connectivity,Custom Portal,https://careers.te.com,265,Direct,"Bengaluru, Karnataka",https://tivrin.com/companies/te-connectivity-35111
 enterprise-apac,Synopsys (incl. Ansys),Enterprise ATS,https://synopsys.avature.net,264,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/synopsys-incl-ansys-29191
+enterprise-apac,Thermo Fisher Scientific,Custom Portal,https://jobs.thermofisher.com,263,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/thermo-fisher-scientific-14593
 enterprise-apac,Rightfit Resources OPC,Custom Portal,https://www.rightfitresources.in,261,Yes,"Bhubaneswar, Hyderabad",https://tivrin.com/companies/rightfit-resources-opc-pvt-ltd-2781
 enterprise-apac,Vertiv,Oracle / Taleo,https://egup.fa.us2.oraclecloud.com,258,Direct,"Pune, Thane",https://tivrin.com/companies/vertiv-34007
-enterprise-apac,Gallagher,Enterprise ATS,https://ajg.jibeapply.com,250,Direct,"Bengaluru, Pune",https://tivrin.com/companies/gallagher-31122
 enterprise-apac,Grant Thornton INDUS,Custom Portal,https://gtssc.ripplehire.com,238,Direct,"Bengaluru, Kolkata",https://tivrin.com/companies/grant-thornton-indus-14624
 enterprise-apac,Axis Finance,Custom Portal,https://axisfinance.ripplehire.com,238,Direct,"Mumbai, Delhi",https://tivrin.com/companies/axis-finance-14622
 enterprise-apac,Yubi,Custom Portal,https://go-yubi.zohorecruit.in,234,Direct,"Chennai, Mumbai",https://tivrin.com/companies/yubi-3216
@@ -362,11 +362,11 @@ enterprise-apac,NAMI,Oracle / Taleo,https://fa-eqgo-saasfaprod1.fa.ocs.oracleclo
 enterprise-apac,SR Expert Services,Custom Portal,https://www.srexpertservices.co.in,217,Yes,"Delhi, Noida",https://tivrin.com/companies/sr-expert-services-llp-12848
 enterprise-apac,Nokia,Oracle / Taleo,https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com,213,Direct,"Bengaluru, Chennai",https://tivrin.com/companies/nokia-28800
 enterprise-apac,Dalmia Bharat Group,Oracle / Taleo,https://fa-ekwr-saasfaprod1.fa.ocs.oraclecloud.com,212,Direct,"Delhi, Kolkata",https://tivrin.com/companies/dalmia-bharat-group-34076
-enterprise-apac,Microsoft,Custom Portal,https://apply.careers.microsoft.com,207,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/microsoft-14626
 enterprise-apac,Infinite Computer Solutions,Enterprise ATS,https://sjobs.brassring.com,197,Direct,"Bengaluru, Noida",https://tivrin.com/companies/infinite-computer-solutions-31126
 enterprise-apac,L&T Technology Services,Custom Portal,https://jobs.ltts.com,196,Direct,"Vadodara, Bengaluru",https://tivrin.com/companies/landt-technology-services-28573
-enterprise-apac,HSBC,Custom Portal,https://portal.careers.hsbc.com,191,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/hsbc-14636
+enterprise-apac,HSBC,Custom Portal,https://portal.careers.hsbc.com,192,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/hsbc-14636
 enterprise-apac,Alstom,Custom Portal,https://jobsearch.alstom.com,191,Direct,"Bengaluru, Coimbatore",https://tivrin.com/companies/alstom-28790
+enterprise-apac,Apple,Custom Portal,https://jobs.apple.com,185,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/apple-28793
 enterprise-apac,Sun Pharma,Custom Portal,https://careers.sunpharma.com,185,Direct,"Mumbai, Halol",https://tivrin.com/companies/sun-pharma-28799
 enterprise-apac,Berger Paints Career Site,Oracle / Taleo,https://iabiiz.fa.ocs.oraclecloud.com,185,Direct,"Kolkata, Chennai",https://tivrin.com/companies/berger-paints-career-site-34080
 enterprise-apac,Prime Search,Custom Portal,https://www.primesearch.in,182,Yes,"Delhi, Gurugram",https://tivrin.com/companies/prime-search-9329
@@ -383,8 +383,8 @@ enterprise-apac,Tata Motors,Custom Portal,https://careers.tatamotors.com,168,Yes
 enterprise-apac,Mphasis,Custom Portal,https://mphasis.ripplehire.com,168,Direct,"Bengaluru, Pune",https://tivrin.com/companies/mphasis-14628
 enterprise-apac,Microchip - International,Custom Portal,https://wd5.myworkdaysite.com,164,Direct,"Bengaluru, Chennai",https://tivrin.com/companies/microchip-international-35221
 enterprise-apac,Flight Centre Travel Group,Custom Portal,https://careers.pageuppeople.com,163,Direct,"Ladakh, Solan",https://tivrin.com/companies/flight-centre-travel-group-34534
-enterprise-apac,Narayana Health,Custom Portal,https://jobs.narayanahealth.org,161,Direct,"Bengaluru, Raipur",https://tivrin.com/companies/narayana-health-17182
 enterprise-apac,FIS,Custom Portal,https://careers.fisglobal.com,158,Direct,"Pune, Aundh",https://tivrin.com/companies/fis-14860
+enterprise-apac,Narayana Health,Custom Portal,https://jobs.narayanahealth.org,155,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/narayana-health-17182
 enterprise-apac,Publicis Groupe (incl. Publicis Sapient),Enterprise ATS,https://publicisgroupe.jibeapply.com,154,Direct,"Bengaluru, Gurugram",https://tivrin.com/companies/publicis-groupe-incl-publicis-sapient-31127
 enterprise-apac,Novartis ACC,Custom Portal,https://www.novartis.com,153,Direct,"Hyderabad, Mumbai",https://tivrin.com/companies/novartis-acc-14851
 enterprise-apac,Renesas,Custom Portal,https://jobs.renesas.com,152,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/renesas-14862
@@ -392,7 +392,7 @@ enterprise-apac,Renesas JP,Custom Portal,https://career.renesas.com,152,Direct,"
 enterprise-apac,IHG Career,Oracle / Taleo,https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com,152,Direct,"Gurugram, Bengaluru",https://tivrin.com/companies/ihg-career-34079
 enterprise-apac,AgileEngine,Custom Portal,https://agileengine.zohorecruit.com,150,Direct,"Noida, Indore",https://tivrin.com/companies/agileengine-11881
 enterprise-apac,Goldman Sachs,Custom Portal,https://api-higher.gs.com,150,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/goldman-sachs-28808
-enterprise-apac,Hexaware Technologies,Oracle / Taleo,https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com,149,Direct,"Mumbai, Navi Mumbai",https://tivrin.com/companies/hexaware-technologies-14861
+enterprise-apac,Hexaware Technologies,Oracle / Taleo,https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com,149,Direct,"Navi Mumbai, Nagpur",https://tivrin.com/companies/hexaware-technologies-14861
 enterprise-apac,Bunge,Custom Portal,https://jobs.bunge.com,149,Direct,"Punjab, Rajpura",https://tivrin.com/companies/bunge-28796
 enterprise-apac,PayU India,Custom Portal,https://careers.payu.in,145,Direct,"Bengaluru, Gurugram",https://tivrin.com/companies/payu-india-28797
 enterprise-apac,New Vision,Custom Portal,https://careers-newvision.peoplestrong.com,144,Direct,"Pune, Hyderabad",https://tivrin.com/companies/new-vision-14788
@@ -423,7 +423,6 @@ enterprise-apac,T S Project Eagle,Custom Portal,https://careersite.zohorecruit.c
 enterprise-apac,Delta Air Lines (Delta Tech Hub),Enterprise ATS,https://dth.avature.net,119,Direct,Bengaluru,https://tivrin.com/companies/delta-air-lines-delta-tech-hub-29210
 enterprise-apac,Cyber Infrastructure (CIS),Custom Portal,https://career.cisin.com,117,Direct,Indore,https://tivrin.com/companies/cyber-infrastructure-cis-14400
 enterprise-apac,Takeda Pharmaceutical,Custom Portal,https://jobs.takeda.com,116,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/takeda-pharmaceutical-34339
-enterprise-apac,ARM,Custom Portal,https://careers.arm.com,116,Direct,"Bengaluru, Noida",https://tivrin.com/companies/arm-14865
 enterprise-apac,Fujitsu,Custom Portal,https://www.jobs.global.fujitsu.com,116,Direct,"Pune, Bengaluru",https://tivrin.com/companies/fujitsu-29075
 enterprise-apac,The Cigna Group,Custom Portal,https://jobs.thecignagroup.com,115,Direct,"Bengaluru, Hyderabad",https://tivrin.com/companies/the-cigna-group-17554
 enterprise-apac,TechnipFMC,Custom Portal,https://careers.technipfmc.com,115,Direct,"Hyderabad, Noida",https://tivrin.com/companies/technipfmc-35005
@@ -437,6 +436,7 @@ enterprise-apac,Namdevcareers,Custom Portal,https://namdevcareers.peoplestrong.c
 enterprise-apac,Satincorp,Custom Portal,https://satincorp.zohorecruit.in,104,Yes,"Pune, Bengaluru",https://tivrin.com/companies/satincorp-20406
 enterprise-apac,Jupiter Hospital,Custom Portal,https://jupiterhospitalcareers.peoplestrong.com,101,Direct,"Indore, Thane",https://tivrin.com/companies/jupiter-hospital-19132
 enterprise-apac,Dell Technologies,Custom Portal,https://enterpriseplatform.dell.com,101,Direct,"Bengaluru, Chennai",https://tivrin.com/companies/dell-technologies-28854
+enterprise-apac,Cargill,Custom Portal,https://jobs.cargill.com,100,Direct,"Bengaluru, Gurugram",https://tivrin.com/companies/cargill-28818
 enterprise-apac,Siemens Energy (incl. Siemens Gamesa),Custom Portal,https://jobs.siemens-energy.com,100,Direct,"Pune, Gurugram",https://tivrin.com/companies/siemens-energy-incl-siemens-gamesa-29888
 enterprise-apac,Ultraviolette Carrers,Custom Portal,https://ultraviolette.zohorecruit.in,100,Direct,"Bengaluru, Delhi",https://tivrin.com/companies/ultraviolette-carrers-28203
 enterprise-apac,TresVista,Custom Portal,https://tresvista.ripplehire.com,100,Direct,"Pune, Bengaluru",https://tivrin.com/companies/tresvista-19130
@@ -459,7 +459,6 @@ enterprise-apac,Ericsson,Custom Portal,https://jobs.ericsson.com,88,Direct,"Noid
 enterprise-apac,Alight Solutions,Custom Portal,https://careers.alight.com,88,Direct,"Gurugram, Noida",https://tivrin.com/companies/alight-solutions-33668
 enterprise-apac,MetLife,Custom Portal,https://www.metlifecareers.com,88,Direct,"Noida, Pune",https://tivrin.com/companies/metlife-29212
 enterprise-apac,Waters Corporation,iCIMS,https://internationalcareers-waters.icims.com,88,Direct,"Bengaluru, Mumbai",https://tivrin.com/companies/waters-corporation-31129
-enterprise-apac,PUMA,Custom Portal,https://about.puma.com,87,Direct,"Pune, Bengaluru",https://tivrin.com/companies/puma-28633
 enterprise-apac,Assa Abloy,Custom Portal,https://assaabloy.jobs2web.com,87,Yes,"Chennai, Mumbai",https://tivrin.com/companies/assa-abloy-35003
 enterprise-apac,#1 Vinayak InfoSoft - SEO Company Ahmedabad,Custom Portal,https://jobs.vinayakinfosoft.com,86,Yes,Ahmedabad,https://tivrin.com/companies/1-vinayak-infosoft-seo-company-ahmedabad-34343
 enterprise-apac,eBay,Custom Portal,https://jobs.ebayinc.com,84,Direct,Bengaluru,https://tivrin.com/companies/ebay-28813
@@ -550,7 +549,8 @@ enterprise-apac,YouthNet,Custom Portal,https://www.youthnet.org.in,43,Yes,"Kohim
 enterprise-apac,Vestas,Custom Portal,https://careers.vestas.com,43,Direct,"Chennai, Bengaluru",https://tivrin.com/companies/vestas-28892
 enterprise-apac,TeamPlus,Custom Portal,https://www.teamplusindia.in,37,Direct,"Bengaluru, Thane",https://tivrin.com/companies/teamplus-21900
 enterprise-apac,Air Arabia,Custom Portal,https://www.airarabiagroupcareers.com,34,Direct,Pune,https://tivrin.com/companies/air-arabia-36435
-enterprise-apac,Four Seasons Hotels,Custom Portal,https://careers.fourseasons.com,8,Direct,"Mumbai, Bengaluru",https://tivrin.com/companies/four-seasons-hotels-34664
+global-ats,Vishay Components,Workday,https://vishay.wd3.myworkdayjobs.com,39,Direct,"Mumbai, Loni",https://tivrin.com/companies/as035-vishay-components-616
+global-ats,Samsung India Electronics,Workday,https://sec.wd3.myworkdayjobs.com,39,Direct,"Bengaluru, Noida",https://tivrin.com/companies/samsung-india-electronics-688
 global-ats,Fortive,Eightfold,https://fortive.eightfold.ai,38,Direct,"Bengaluru, Maharashtra",https://tivrin.com/companies/fortive-34161
 global-ats,Oliver - Apac,Greenhouse,https://boards.greenhouse.io/oliverseapac,38,Direct,"Mumbai, Gurugram",https://tivrin.com/companies/oliver-apac-445
 global-ats,First Advantage Global Operating Center (GOC),Workday,https://firstadvantage.wd5.myworkdayjobs.com,38,Direct,Bengaluru…,https://tivrin.com/companies/first-advantage-global-operating-center-goc-710
