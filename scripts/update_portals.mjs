@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Daily live updater for Tivrin/awesome-direct-career-portals
- * Pulls 500+ top Global, Remote, Gulf (GCC), and India/APAC employers' direct career portals
+ * Pulls top Global, Remote, Gulf (GCC), and India/APAC employers' direct career portals
  * straight from Tivrin's live verified employer directory (https://tivrin.com/companies)
  * and live RSS JSON feeds (https://tivrin.com/feeds/rss/[topic].json).
  *
@@ -418,14 +418,14 @@ ${rows}
 
 # Awesome Direct Career Portals (500+ Verified Employers)
 
-**Apply to any job in 1 click. Never fill out a career portal again.**
+**Upload your CV once. Apply in one click.**
 
-Daily auto-updated directory of **${portals.length} verified global, remote, Gulf (GCC), and India/APAC employers' direct career portals** (**Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS & official corporate career sites**) representing **${totalOpenRoles.toLocaleString("en-US")}+ live open roles** — synced directly from [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
+Daily auto-updated directory of **verified global, remote, Gulf (GCC), and India/APAC employers' direct career portals** (**Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS & official corporate career sites**) — synced directly from [**Tivrin**](https://tivrin.com) (verified roles from employers' own career sites around the globe).
 
 <p>
   <a href="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml"><img src="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml/badge.svg" alt="Daily Career Portals Sync" /></a>
   <a href="https://tivrin.com/extension"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="AI Job Copilot Extension" /></a>
-  <a href="https://tivrin.com/companies"><img src="https://img.shields.io/badge/All_34,000+_Employers-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Browse All Employers on Tivrin" /></a>
+  <a href="https://tivrin.com/companies"><img src="https://img.shields.io/badge/All_Employers-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Browse All Employers on Tivrin" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Alerts" /></a>
 </p>
 
@@ -469,7 +469,7 @@ ${atsRows}
 - [**ATS Resume Templates & Negotiation Scripts (OSS)**](https://github.com/Tivrin/ats-resume-and-negotiation-templates) — Open-source Markdown, LaTeX & Plaintext resumes, counter-offer scripts & STAR interview guides.
 - [**AI JD Keyword Match**](https://tivrin.com/tools/jd-match) · [**ATS Resume Score**](https://tivrin.com/tools/resume-score) · [**Offer Compare**](https://tivrin.com/tools/offer-compare) · [**Salary Calculator**](https://tivrin.com/tools/salary-calculator) · [**2026 Hiring Pulse Report**](https://tivrin.com/reports/hiring-pulse-2026)
 - [**Global Visa Sponsor & Eligibility Checker**](https://tivrin.com/tools/visa-checker) — Look up US H-1B, UK Skilled Worker, and Singapore EP sponsors + 5-country eligibility.
-- [**100%-Remote Global Jobs Feed (10,700+ Roles)**](https://tivrin.com/feeds/generic-remote.xml) — Dedicated zero-auth XML feed of verified 100%-remote roles across 28 global markets.
+- [**100%-Remote Global Jobs Feed**](https://tivrin.com/feeds/generic-remote.xml) — Dedicated zero-auth XML feed of verified 100%-remote roles across the globe.
 - **MCP Server (\`tivrin-mcp-server 1.3.1\`, 9 Tools):** Connect \`https://tivrin.com/mcp/public\` or run \`npx -y github:Tivrin/tivrin-mcp-server\` ([Connector Guide](https://tivrin.com/connector)).
 - [**Query Live Roles Inside Claude, ChatGPT or Cursor (Zero-Auth MCP)**](https://tivrin.com/mcp/public) — \`claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public\` ([MCP setup & CLI](https://github.com/Tivrin/tivrin-mcp-server) · [Connector Guide](https://tivrin.com/connector))
 
@@ -500,7 +500,7 @@ Want to suggest a direct employer career portal or ATS classifier improvement? S
 
 <div align="center">
 
-Built by [**Tivrin**](https://tivrin.com) · [Browse All 34,000+ Employers](https://tivrin.com/companies) · [2026 Hiring Pulse](https://tivrin.com/reports/hiring-pulse-2026) · [Download Apps](https://tivrin.com/download) · [Browser Extension](https://tivrin.com/extension) · [iOS](https://apps.apple.com/in/app/id6831881624) · [Android](https://play.google.com/store/apps/details?id=com.highlisted.app) · [MCP Server](https://github.com/Tivrin/tivrin-mcp-server)
+Built by [**Tivrin**](https://tivrin.com) · [Browse All Employers](https://tivrin.com/companies) · [2026 Hiring Pulse](https://tivrin.com/reports/hiring-pulse-2026) · [Download Apps](https://tivrin.com/download) · [Browser Extension](https://tivrin.com/extension) · [iOS](https://apps.apple.com/in/app/id6831881624) · [Android](https://play.google.com/store/apps/details?id=com.highlisted.app) · [MCP Server](https://github.com/Tivrin/tivrin-mcp-server)
 
 </div>
 `;
