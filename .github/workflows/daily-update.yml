@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Fetch 500+ live verified direct career portals from Tivrin
+      - name: Fetch verified direct career portals from Tivrin
         run: node scripts/update_portals.mjs
 
       - name: Commit and push updated directory
@@ -37,8 +37,7 @@ jobs:
             echo "No portal changes detected."
             exit 0
           fi
-          COUNT=$(node -e 'console.log(JSON.parse(require("fs").readFileSync("data/portals.json","utf8")).total_portals)')
           DATE_UTC=$(date -u +"%Y-%m-%d")
           git add README.md data/portals.json data/portals.csv
-          git commit -m "chore: refresh ${COUNT} verified direct employer career portals (${DATE_UTC})"
+          git commit -m "chore: refresh direct employer career portals (${DATE_UTC})"
           git push

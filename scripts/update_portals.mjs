@@ -337,14 +337,12 @@ function buildCsv(portals) {
 
 function buildReadme(portals, updatedIso) {
   const updatedHuman = new Date(updatedIso).toUTCString().replace("GMT", "UTC");
-  const totalOpenRoles = portals.reduce((sum, p) => sum + p.open_roles, 0);
-  const statedPayCount = portals.filter((p) => p.stated_pay).length;
 
   const atsMap = new Map();
   for (const p of portals) atsMap.set(p.ats, (atsMap.get(p.ats) || 0) + 1);
   const atsRows = [...atsMap.entries()]
     .sort((a, b) => b[1] - a[1])
-    .map(([ats, cnt]) => `| **${escapeMd(ats)}** | **${cnt}** | ${((cnt / portals.length) * 100).toFixed(1)}% |`)
+    .map(([ats, cnt]) => `| **${escapeMd(ats)}** | ${((cnt / portals.length) * 100).toFixed(1)}% |`)
     .join("\n");
 
   const SECTIONS = [
@@ -382,9 +380,8 @@ function buildReadme(portals, updatedIso) {
 
   const regionSummaryRows = SECTIONS.map((s) => {
     const list = byRegion.get(s.id) || [];
-    const roles = list.reduce((acc, x) => acc + x.open_roles, 0);
-    return `| [${s.title}](#${s.anchor}) | **${list.length}** | **${roles.toLocaleString("en-US")}** |`;
-  }).join("\n");
+    return list.length ? `- [${s.title}](#${s.anchor})` : "";
+  }).filter(Boolean).join("\n");
 
   const sectionBlocks = SECTIONS.map((s) => {
     const list = byRegion.get(s.id) || [];
@@ -392,18 +389,18 @@ function buildReadme(portals, updatedIso) {
     const rows = list.map((p) => {
       const hostLabel = p.portal_host.replace(/^www\./, "");
       const payBadge = p.stated_pay ? "Stated Pay" : "Direct";
-      return `| **${escapeMd(p.name)}** | \`${escapeMd(p.ats)}\` | [${escapeMd(hostLabel)}](${p.portal_url}) | **${p.open_roles.toLocaleString("en-US")}** | ${payBadge} | ${escapeMd(p.hubs)} | [1-Click Apply →](${p.tivrin_url}) |`;
+      return `| **${escapeMd(p.name)}** | \`${escapeMd(p.ats)}\` | [${escapeMd(hostLabel)}](${p.portal_url}) | ${payBadge} | ${escapeMd(p.hubs)} | [1-Click Apply →](${p.tivrin_url}) |`;
     }).join("\n");
 
     return `## ${s.title}
 
 > ${s.blurb}
 
-| Company | ATS Platform | Direct Career Portal | Open Roles | Pay Info | Primary Hubs | Apply via Tivrin |
-| :--- | :---: | :--- | :---: | :---: | :--- | :---: |
+| Company | ATS Platform | Direct Career Portal | Pay Info | Primary Hubs | Apply via Tivrin |
+| :--- | :---: | :--- | :---: | :--- | :---: |
 ${rows}
 
-<p align="right"><a href="#awesome-direct-career-portals-500-verified-employers">↑ Back to top</a></p>`;
+<p align="right"><a href="#awesome-direct-career-portals">↑ Back to top</a></p>`;
   }).filter(Boolean).join("\n\n---\n\n");
 
   return `<div align="center">
@@ -416,7 +413,7 @@ ${rows}
   </picture>
 </a>
 
-# Awesome Direct Career Portals (500+ Verified Employers)
+# Awesome Direct Career Portals
 
 **Upload your CV once. Apply in one click.**
 
@@ -430,9 +427,6 @@ Daily auto-updated directory of **verified global, remote, Gulf (GCC), and India
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Verified_Direct_Portals-${portals.length}-16a34a?style=flat-square" alt="Verified Direct Portals" />
-  <img src="https://img.shields.io/badge/Live_Open_Roles-${totalOpenRoles.toLocaleString("en-US")}+-2563eb?style=flat-square" alt="Live Open Roles" />
-  <img src="https://img.shields.io/badge/Stated_Pay_Employers-${statedPayCount}-7c3aed?style=flat-square" alt="Stated Pay Employers" />
   <img src="https://img.shields.io/badge/Updates-Daily_at_06:45_UTC-111111?style=flat-square" alt="Daily Sync" />
 </p>
 
@@ -445,20 +439,17 @@ Daily auto-updated directory of **verified global, remote, Gulf (GCC), and India
 ## Live Directory Summary
 
 - **Last synced:** \`${updatedHuman}\`
-- **Verified direct career portals:** **${portals.length}** employers (**${statedPayCount}** with employer-stated pay ranges visible)
-- **Live open roles across listed portals:** **${totalOpenRoles.toLocaleString("en-US")}+**
+- **Every link goes to the employer's own career page.**
 - **Machine-readable open exports:** [\`data/portals.json\`](data/portals.json) · [\`data/portals.csv\`](data/portals.csv)
 
 ### Coverage by Category
 
-| Directory Section | Verified Portals | Live Open Roles |
-| :--- | :---: | :---: |
 ${regionSummaryRows}
 
 ### Coverage by ATS Platform
 
-| ATS / Career Portal Platform | Employers | Share |
-| :--- | :---: | :---: |
+| ATS / Career Portal Platform | Share of this list |
+| :--- | :---: |
 ${atsRows}
 
 ---
@@ -491,7 +482,7 @@ Every day at **06:45 UTC**, GitHub Actions ([daily-update.yml](.github/workflows
 
 1. Queries Tivrin's live verified employer directory (\`https://tivrin.com/companies\`) and live JSON feeds (\`/feeds/rss/remote.json\`, \`global.json\`, \`gulf.json\`, \`ai-ml.json\`, \`tech.json\`, \`finance.json\`).
 2. Verifies each employer's official direct career portal URL (Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Eightfold, Oracle/Taleo, iCIMS, SuccessFactors, or corporate career site) and filters out third-party job boards and staffing aggregators.
-3. Refreshes live open role counts, stated-pay flags, primary hiring hubs, and canonical 1-click Tivrin company URLs.
+3. Refreshes stated-pay flags, primary hiring hubs, and canonical 1-click Tivrin company URLs.
 4. Regenerates \`README.md\`, [\`data/portals.json\`](data/portals.json), and [\`data/portals.csv\`](data/portals.csv).
 
 ## Contributing & License
@@ -691,9 +682,6 @@ async function main() {
     JSON.stringify({
       updated_at: updatedIso,
       source: "https://tivrin.com/companies",
-      total_portals: selected.length,
-      total_open_roles: selected.reduce((s, x) => s + x.open_roles, 0),
-      stated_pay_employers: selected.filter((x) => x.stated_pay).length,
       portals: selected,
     }, null, 2) + "\n",
     "utf8"
