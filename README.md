@@ -16,8 +16,8 @@ Daily auto-updated directory of **verified global, remote, Gulf (GCC), and India
 
 <p>
   <a href="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml"><img src="https://github.com/Tivrin/awesome-direct-career-portals/actions/workflows/daily-update.yml/badge.svg" alt="Daily Career Portals Sync" /></a>
-  <a href="https://tivrin.com/extension"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="AI Job Copilot Extension" /></a>
-  <a href="https://tivrin.com/companies"><img src="https://img.shields.io/badge/All_Employers-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Browse All Employers on Tivrin" /></a>
+  <a href="https://tivrin.com/extension"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=8FA2FF" alt="AI Job Copilot Extension" /></a>
+  <a href="https://tivrin.com/companies"><img src="https://img.shields.io/badge/All_Employers-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=8FA2FF" alt="Browse All Employers on Tivrin" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Alerts" /></a>
 </p>
 
