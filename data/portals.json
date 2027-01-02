@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:26:09.062Z",
+  "updated_at": "2027-01-02T14:05:34.701Z",
   "source": "https://tivrin.com/companies",
   "portals": [
     {
@@ -135,6 +135,18 @@
       "tivrin_url": "https://tivrin.com/companies/highlevel-3134"
     },
     {
+      "name": "Sarvam",
+      "slug": "sarvam-2278",
+      "ats": "Ashby",
+      "portal_url": "https://jobs.ashbyhq.com/sarvam",
+      "portal_host": "jobs.ashbyhq.com",
+      "open_roles": 49,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Delhi",
+      "region": "global-remote",
+      "tivrin_url": "https://tivrin.com/companies/sarvam-2278"
+    },
+    {
       "name": "AHEAD",
       "slug": "ahead-3267",
       "ats": "Lever",
@@ -145,18 +157,6 @@
       "hubs": "Gurugram, Hyderabad",
       "region": "global-remote",
       "tivrin_url": "https://tivrin.com/companies/ahead-3267"
-    },
-    {
-      "name": "Sarvam",
-      "slug": "sarvam-2278",
-      "ats": "Ashby",
-      "portal_url": "https://jobs.ashbyhq.com/sarvam",
-      "portal_host": "jobs.ashbyhq.com",
-      "open_roles": 46,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Delhi",
-      "region": "global-remote",
-      "tivrin_url": "https://tivrin.com/companies/sarvam-2278"
     },
     {
       "name": "Hevo Data",
@@ -255,18 +255,6 @@
       "tivrin_url": "https://tivrin.com/companies/opengov-2280"
     },
     {
-      "name": "TTEC Digital",
-      "slug": "ttec-digital-4067",
-      "ats": "Lever",
-      "portal_url": "https://jobs.lever.co/ttecdigital",
-      "portal_host": "jobs.lever.co",
-      "open_roles": 31,
-      "stated_pay": false,
-      "hubs": "Hyderabad",
-      "region": "global-remote",
-      "tivrin_url": "https://tivrin.com/companies/ttec-digital-4067"
-    },
-    {
       "name": "Riveron",
       "slug": "riveron-2301",
       "ats": "Ashby",
@@ -277,6 +265,18 @@
       "hubs": "Bengaluru, Pune",
       "region": "global-remote",
       "tivrin_url": "https://tivrin.com/companies/riveron-2301"
+    },
+    {
+      "name": "TTEC Digital",
+      "slug": "ttec-digital-4067",
+      "ats": "Lever",
+      "portal_url": "https://jobs.lever.co/ttecdigital",
+      "portal_host": "jobs.lever.co",
+      "open_roles": 29,
+      "stated_pay": false,
+      "hubs": "Hyderabad",
+      "region": "global-remote",
+      "tivrin_url": "https://tivrin.com/companies/ttec-digital-4067"
     },
     {
       "name": "Lingaro",
@@ -368,7 +368,7 @@
       "ats": "Lever",
       "portal_url": "https://jobs.lever.co/netomi",
       "portal_host": "jobs.lever.co",
-      "open_roles": 6,
+      "open_roles": 5,
       "stated_pay": false,
       "hubs": "Gurugram",
       "region": "global-remote",
@@ -471,28 +471,28 @@
       "tivrin_url": "https://tivrin.com/companies/aster-dm-healthcare-29067"
     },
     {
-      "name": "Cisco",
-      "slug": "cisco-56",
-      "ats": "Workday",
-      "portal_url": "https://cisco.wd5.myworkdayjobs.com",
-      "portal_host": "cisco.wd5.myworkdayjobs.com",
-      "open_roles": 794,
+      "name": "Marriott International",
+      "slug": "marriott-international-14470",
+      "ats": "Oracle / Taleo",
+      "portal_url": "https://ejwl.fa.us2.oraclecloud.com",
+      "portal_host": "ejwl.fa.us2.oraclecloud.com",
+      "open_roles": 859,
       "stated_pay": false,
       "hubs": "Bengaluru, Mumbai",
       "region": "gulf-gcc",
-      "tivrin_url": "https://tivrin.com/companies/cisco-56"
+      "tivrin_url": "https://tivrin.com/companies/marriott-international-14470"
     },
     {
-      "name": "Hilton",
-      "slug": "hilton-28783",
-      "ats": "Oracle / Taleo",
-      "portal_url": "https://efet.fa.us2.oraclecloud.com",
-      "portal_host": "efet.fa.us2.oraclecloud.com",
-      "open_roles": 328,
+      "name": "Accor",
+      "slug": "accor-2266",
+      "ats": "Custom Portal",
+      "portal_url": "https://careers.accor.com",
+      "portal_host": "careers.accor.com",
+      "open_roles": 575,
       "stated_pay": false,
-      "hubs": "Bengaluru, Gurugram",
+      "hubs": "Mumbai, Chennai",
       "region": "gulf-gcc",
-      "tivrin_url": "https://tivrin.com/companies/hilton-28783"
+      "tivrin_url": "https://tivrin.com/companies/accor-2266"
     },
     {
       "name": "DP World",
@@ -519,6 +519,18 @@
       "tivrin_url": "https://tivrin.com/companies/qatar-airways-28451"
     },
     {
+      "name": "IBM",
+      "slug": "ibm-28779",
+      "ats": "Custom Portal",
+      "portal_url": "https://www-api.ibm.com",
+      "portal_host": "www-api.ibm.com",
+      "open_roles": 2205,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Hyderabad",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/ibm-28779"
+    },
+    {
       "name": "Accenture",
       "slug": "accenture-53",
       "ats": "Workday",
@@ -529,18 +541,6 @@
       "hubs": "Bengaluru, Navi Mumbai",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/accenture-53"
-    },
-    {
-      "name": "Amazon",
-      "slug": "amazon-28778",
-      "ats": "Custom Portal",
-      "portal_url": "https://www.amazon.jobs",
-      "portal_host": "www.amazon.jobs",
-      "open_roles": 1453,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Hyderabad",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/amazon-28778"
     },
     {
       "name": "PricewaterhouseCoopers Services",
@@ -584,7 +584,7 @@
       "ats": "Workday",
       "portal_url": "https://citi.wd5.myworkdayjobs.com",
       "portal_host": "citi.wd5.myworkdayjobs.com",
-      "open_roles": 832,
+      "open_roles": 814,
       "stated_pay": false,
       "hubs": "Pune, Mumbai",
       "region": "global-ats",
@@ -625,6 +625,18 @@
       "hubs": "Hyderabad",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/amgen-108"
+    },
+    {
+      "name": "Cisco",
+      "slug": "cisco-56",
+      "ats": "Workday",
+      "portal_url": "https://cisco.wd5.myworkdayjobs.com",
+      "portal_host": "cisco.wd5.myworkdayjobs.com",
+      "open_roles": 560,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Mumbai",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/cisco-56"
     },
     {
       "name": "GE Renewable Energy Technologies",
@@ -675,6 +687,18 @@
       "tivrin_url": "https://tivrin.com/companies/nvidia-57"
     },
     {
+      "name": "Maersk GSC (India) P.L.",
+      "slug": "maersk-gsc-india-p-l-112",
+      "ats": "Workday",
+      "portal_url": "https://maersk.wd3.myworkdayjobs.com",
+      "portal_host": "maersk.wd3.myworkdayjobs.com",
+      "open_roles": 396,
+      "stated_pay": false,
+      "hubs": "Chennai, Pune",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/maersk-gsc-india-p-l-112"
+    },
+    {
       "name": "Worley",
       "slug": "worley-28804",
       "ats": "Eightfold",
@@ -685,18 +709,6 @@
       "hubs": "Navi Mumbai, Vadodara",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/worley-28804"
-    },
-    {
-      "name": "Maersk GSC (India) P.L.",
-      "slug": "maersk-gsc-india-p-l-112",
-      "ats": "Workday",
-      "portal_url": "https://maersk.wd3.myworkdayjobs.com",
-      "portal_host": "maersk.wd3.myworkdayjobs.com",
-      "open_roles": 364,
-      "stated_pay": false,
-      "hubs": "Chennai, Pune",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/maersk-gsc-india-p-l-112"
     },
     {
       "name": "HP",
@@ -795,18 +807,6 @@
       "tivrin_url": "https://tivrin.com/companies/co-afssa-apex-fund-services-s-a-387"
     },
     {
-      "name": "Upstream Rehabilitation",
-      "slug": "upstream-rehabilitation-1104",
-      "ats": "Greenhouse",
-      "portal_url": "https://boards.greenhouse.io/urpt",
-      "portal_host": "boards.greenhouse.io",
-      "open_roles": 279,
-      "stated_pay": false,
-      "hubs": "Goa, Tamil Nadu",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/upstream-rehabilitation-1104"
-    },
-    {
       "name": "NTT Managed Services",
       "slug": "ntt-managed-services-113",
       "ats": "Workday",
@@ -903,18 +903,6 @@
       "tivrin_url": "https://tivrin.com/companies/state-street-65"
     },
     {
-      "name": "Linxon India Engineering",
-      "slug": "linxon-india-engineering-389",
-      "ats": "Workday",
-      "portal_url": "https://slihrms.wd3.myworkdayjobs.com",
-      "portal_host": "slihrms.wd3.myworkdayjobs.com",
-      "open_roles": 223,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Gurugram",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/linxon-india-engineering-389"
-    },
-    {
       "name": "Applied Materials",
       "slug": "applied-materials-67",
       "ats": "Workday",
@@ -975,6 +963,18 @@
       "tivrin_url": "https://tivrin.com/companies/lseg-63"
     },
     {
+      "name": "Linxon India Engineering",
+      "slug": "linxon-india-engineering-389",
+      "ats": "Workday",
+      "portal_url": "https://slihrms.wd3.myworkdayjobs.com",
+      "portal_host": "slihrms.wd3.myworkdayjobs.com",
+      "open_roles": 202,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Gurugram",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/linxon-india-engineering-389"
+    },
+    {
       "name": "WM Global Technology Services",
       "slug": "wm-global-technology-services-403",
       "ats": "Workday",
@@ -1011,18 +1011,6 @@
       "tivrin_url": "https://tivrin.com/companies/in04-valeo-414"
     },
     {
-      "name": "Verkada",
-      "slug": "verkada-40315",
-      "ats": "Greenhouse",
-      "portal_url": "https://boards.greenhouse.io/verkada",
-      "portal_host": "boards.greenhouse.io",
-      "open_roles": 195,
-      "stated_pay": false,
-      "hubs": "Bay, Kolkata",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/verkada-40315"
-    },
-    {
       "name": "Pharmaceutical Product Development Spain SL",
       "slug": "m-264680-pharmaceutical-product-development-spain-sl-388",
       "ats": "Workday",
@@ -1030,7 +1018,7 @@
       "portal_host": "thermofisher.wd5.myworkdayjobs.com",
       "open_roles": 190,
       "stated_pay": false,
-      "hubs": "Bengaluru…",
+      "hubs": "Bengaluru, Hyderabad",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/m-264680-pharmaceutical-product-development-spain-sl-388"
     },
@@ -1119,16 +1107,16 @@
       "tivrin_url": "https://tivrin.com/companies/c6-bank-39908"
     },
     {
-      "name": "Joya",
-      "slug": "joya-40441",
+      "name": "Sisco",
+      "slug": "sisco-74037",
       "ats": "Greenhouse",
-      "portal_url": "https://boards.greenhouse.io/joya",
+      "portal_url": "https://boards.greenhouse.io/sisco",
       "portal_host": "boards.greenhouse.io",
-      "open_roles": 171,
-      "stated_pay": false,
-      "hubs": "Joya",
+      "open_roles": 169,
+      "stated_pay": true,
+      "hubs": "Tiruchirappalli, Coimbatore",
       "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/joya-40441"
+      "tivrin_url": "https://tivrin.com/companies/sisco-74037"
     },
     {
       "name": "KSB",
@@ -1155,6 +1143,30 @@
       "tivrin_url": "https://tivrin.com/companies/carl-zeiss-india-bangalore-475"
     },
     {
+      "name": "Joya",
+      "slug": "joya-40441",
+      "ats": "Greenhouse",
+      "portal_url": "https://boards.greenhouse.io/joya",
+      "portal_host": "boards.greenhouse.io",
+      "open_roles": 159,
+      "stated_pay": false,
+      "hubs": "Joya",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/joya-40441"
+    },
+    {
+      "name": "Ms",
+      "slug": "ms-442",
+      "ats": "Workday",
+      "portal_url": "https://ms.wd5.myworkdayjobs.com",
+      "portal_host": "ms.wd5.myworkdayjobs.com",
+      "open_roles": 156,
+      "stated_pay": false,
+      "hubs": "Mumbai, Bengaluru",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/ms-442"
+    },
+    {
       "name": "Dentsu Global Services",
       "slug": "dentsu-global-services-130",
       "ats": "Workday",
@@ -1162,7 +1174,7 @@
       "portal_host": "dentsuaegis.wd3.myworkdayjobs.com",
       "open_roles": 151,
       "stated_pay": false,
-      "hubs": "Bengaluru, Mumbai",
+      "hubs": "Mumbai, Bengaluru",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/dentsu-global-services-130"
     },
@@ -1225,18 +1237,6 @@
       "hubs": "Mumbai, Bengaluru",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/genl-mills-125"
-    },
-    {
-      "name": "Ms",
-      "slug": "ms-442",
-      "ats": "Workday",
-      "portal_url": "https://ms.wd5.myworkdayjobs.com",
-      "portal_host": "ms.wd5.myworkdayjobs.com",
-      "open_roles": 140,
-      "stated_pay": false,
-      "hubs": "Mumbai, Bengaluru",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/ms-442"
     },
     {
       "name": "8080-Johnson & Johnson Private Limited Legal Entity",
@@ -1448,7 +1448,7 @@
       "ats": "Workday",
       "portal_url": "https://erm.wd3.myworkdayjobs.com",
       "portal_host": "erm.wd3.myworkdayjobs.com",
-      "open_roles": 109,
+      "open_roles": 110,
       "stated_pay": false,
       "hubs": "Delhi, Bengaluru",
       "region": "global-ats",
@@ -1659,18 +1659,6 @@
       "tivrin_url": "https://tivrin.com/companies/vertex-tax-solutions-330"
     },
     {
-      "name": "SimCorp",
-      "slug": "simcorp-30665",
-      "ats": "Workday",
-      "portal_url": "https://simcorp.wd3.myworkdayjobs.com",
-      "portal_host": "simcorp.wd3.myworkdayjobs.com",
-      "open_roles": 91,
-      "stated_pay": false,
-      "hubs": "Noida, Hyderabad",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/simcorp-30665"
-    },
-    {
       "name": "Myhrabc",
       "slug": "myhrabc-508",
       "ats": "Workday",
@@ -1767,18 +1755,6 @@
       "tivrin_url": "https://tivrin.com/companies/okta-391"
     },
     {
-      "name": "Ensono Technologies",
-      "slug": "ensono-technologies-30711",
-      "ats": "Workday",
-      "portal_url": "https://itoinc.wd1.myworkdayjobs.com",
-      "portal_host": "itoinc.wd1.myworkdayjobs.com",
-      "open_roles": 84,
-      "stated_pay": false,
-      "hubs": "Pune, Chennai",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/ensono-technologies-30711"
-    },
-    {
       "name": "Hartford Global Services",
       "slug": "hartford-global-services-545",
       "ats": "Workday",
@@ -1789,6 +1765,18 @@
       "hubs": "Hyderabad",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/hartford-global-services-545"
+    },
+    {
+      "name": "Ensono Technologies",
+      "slug": "ensono-technologies-30711",
+      "ats": "Workday",
+      "portal_url": "https://itoinc.wd1.myworkdayjobs.com",
+      "portal_host": "itoinc.wd1.myworkdayjobs.com",
+      "open_roles": 83,
+      "stated_pay": false,
+      "hubs": "Pune, Chennai",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/ensono-technologies-30711"
     },
     {
       "name": "Huron",
@@ -1863,6 +1851,18 @@
       "tivrin_url": "https://tivrin.com/companies/lloyds-offshore-global-services-169"
     },
     {
+      "name": "Altera Digital Health (India)",
+      "slug": "altera-digital-health-india-138",
+      "ats": "Workday",
+      "portal_url": "https://harriscomputer.wd3.myworkdayjobs.com",
+      "portal_host": "harriscomputer.wd3.myworkdayjobs.com",
+      "open_roles": 77,
+      "stated_pay": false,
+      "hubs": "Vadodara, Pune",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/altera-digital-health-india-138"
+    },
+    {
       "name": "Armanino",
       "slug": "armanino-134",
       "ats": "Workday",
@@ -1875,18 +1875,6 @@
       "tivrin_url": "https://tivrin.com/companies/armanino-134"
     },
     {
-      "name": "Altera Digital Health (India)",
-      "slug": "altera-digital-health-india-138",
-      "ats": "Workday",
-      "portal_url": "https://harriscomputer.wd3.myworkdayjobs.com",
-      "portal_host": "harriscomputer.wd3.myworkdayjobs.com",
-      "open_roles": 76,
-      "stated_pay": false,
-      "hubs": "Vadodara, Pune",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/altera-digital-health-india-138"
-    },
-    {
       "name": "Target",
       "slug": "target-79",
       "ats": "Workday",
@@ -1897,6 +1885,18 @@
       "hubs": "Bengaluru",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/target-79"
+    },
+    {
+      "name": "Saks OFF 5TH",
+      "slug": "saks-off-5th-30713",
+      "ats": "Workday",
+      "portal_url": "https://mywdhr.wd1.myworkdayjobs.com",
+      "portal_host": "mywdhr.wd1.myworkdayjobs.com",
+      "open_roles": 76,
+      "stated_pay": false,
+      "hubs": "Bengaluru",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/saks-off-5th-30713"
     },
     {
       "name": "LSI",
@@ -1959,6 +1959,18 @@
       "tivrin_url": "https://tivrin.com/companies/unisys-india-private-ltd-ugs-bangalore-496"
     },
     {
+      "name": "INSC IND GBS India",
+      "slug": "insc-ind-gbs-india-180",
+      "ats": "Workday",
+      "portal_url": "https://freseniusmedicalcare.wd3.myworkdayjobs.com",
+      "portal_host": "freseniusmedicalcare.wd3.myworkdayjobs.com",
+      "open_roles": 73,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Chennai",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/insc-ind-gbs-india-180"
+    },
+    {
       "name": "JDA",
       "slug": "jda-565",
       "ats": "Workday",
@@ -1981,18 +1993,6 @@
       "hubs": "Hyderabad, Verna",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/sanofi-78"
-    },
-    {
-      "name": "INSC IND GBS India",
-      "slug": "insc-ind-gbs-india-180",
-      "ats": "Workday",
-      "portal_url": "https://freseniusmedicalcare.wd3.myworkdayjobs.com",
-      "portal_host": "freseniusmedicalcare.wd3.myworkdayjobs.com",
-      "open_roles": 71,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Chennai",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/insc-ind-gbs-india-180"
     },
     {
       "name": "NIKE",
@@ -2091,18 +2091,6 @@
       "tivrin_url": "https://tivrin.com/companies/mongodb-393"
     },
     {
-      "name": "WPP",
-      "slug": "wpp-394",
-      "ats": "Greenhouse",
-      "portal_url": "https://boards.greenhouse.io/wpp",
-      "portal_host": "boards.greenhouse.io",
-      "open_roles": 66,
-      "stated_pay": false,
-      "hubs": "Mumbai, Chennai",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/wpp-394"
-    },
-    {
       "name": "Vibracoustic",
       "slug": "vibracoustic-541",
       "ats": "Workday",
@@ -2194,21 +2182,21 @@
       "portal_host": "nttglobaldatacenters.wd501.myworkdayjobs.com",
       "open_roles": 62,
       "stated_pay": false,
-      "hubs": "Mumbai, Bengaluru",
+      "hubs": "Mumbai, Navi Mumbai",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/ntt-global-data-centers-and-cloud-infrastructure-555"
     },
     {
-      "name": "Standard & Poors South Asia Services",
-      "slug": "standard-and-poors-south-asia-services-537",
-      "ats": "Workday",
-      "portal_url": "https://spgi.wd5.myworkdayjobs.com",
-      "portal_host": "spgi.wd5.myworkdayjobs.com",
-      "open_roles": 62,
+      "name": "WPP",
+      "slug": "wpp-394",
+      "ats": "Greenhouse",
+      "portal_url": "https://boards.greenhouse.io/wpp",
+      "portal_host": "boards.greenhouse.io",
+      "open_roles": 61,
       "stated_pay": false,
-      "hubs": "Hyderabad, Gurugram",
+      "hubs": "Mumbai, Chennai",
       "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/standard-and-poors-south-asia-services-537"
+      "tivrin_url": "https://tivrin.com/companies/wpp-394"
     },
     {
       "name": "Morgan Stanley",
@@ -2355,6 +2343,18 @@
       "tivrin_url": "https://tivrin.com/companies/vialto-partners-28839"
     },
     {
+      "name": "Standard & Poors South Asia Services",
+      "slug": "standard-and-poors-south-asia-services-537",
+      "ats": "Workday",
+      "portal_url": "https://spgi.wd5.myworkdayjobs.com",
+      "portal_host": "spgi.wd5.myworkdayjobs.com",
+      "open_roles": 54,
+      "stated_pay": false,
+      "hubs": "Hyderabad, Gurugram",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/standard-and-poors-south-asia-services-537"
+    },
+    {
       "name": "Globalhr",
       "slug": "globalhr-489",
       "ats": "Workday",
@@ -2403,6 +2403,18 @@
       "tivrin_url": "https://tivrin.com/companies/fedex-173"
     },
     {
+      "name": "SiFive",
+      "slug": "sifive-154",
+      "ats": "Workday",
+      "portal_url": "https://sifive.wd1.myworkdayjobs.com",
+      "portal_host": "sifive.wd1.myworkdayjobs.com",
+      "open_roles": 53,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Hyderabad",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/sifive-154"
+    },
+    {
       "name": "Mars Int'l",
       "slug": "mars-int-l-208",
       "ats": "Workday",
@@ -2413,18 +2425,6 @@
       "hubs": "Hyderabad, Mumbai",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/mars-int-l-208"
-    },
-    {
-      "name": "SiFive",
-      "slug": "sifive-154",
-      "ats": "Workday",
-      "portal_url": "https://sifive.wd1.myworkdayjobs.com",
-      "portal_host": "sifive.wd1.myworkdayjobs.com",
-      "open_roles": 52,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Hyderabad",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/sifive-154"
     },
     {
       "name": "WPP Media",
@@ -2487,6 +2487,18 @@
       "tivrin_url": "https://tivrin.com/companies/silabs-218"
     },
     {
+      "name": "SimCorp",
+      "slug": "simcorp-30665",
+      "ats": "Workday",
+      "portal_url": "https://simcorp.wd3.myworkdayjobs.com",
+      "portal_host": "simcorp.wd3.myworkdayjobs.com",
+      "open_roles": 50,
+      "stated_pay": false,
+      "hubs": "Noida, Hyderabad",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/simcorp-30665"
+    },
+    {
       "name": "IN00 Agilent Technologies",
       "slug": "in00-agilent-technologies-534",
       "ats": "Workday",
@@ -2521,18 +2533,6 @@
       "hubs": "Noida, Pune",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/ukg-35140"
-    },
-    {
-      "name": "nVent Electrical Products",
-      "slug": "nvent-electrical-products-578",
-      "ats": "Workday",
-      "portal_url": "https://nvent.wd5.myworkdayjobs.com",
-      "portal_host": "nvent.wd5.myworkdayjobs.com",
-      "open_roles": 49,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Mumbai",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/nvent-electrical-products-578"
     },
     {
       "name": "Enfusion Softech",
@@ -2595,6 +2595,18 @@
       "tivrin_url": "https://tivrin.com/companies/kla-35362"
     },
     {
+      "name": "nVent Electrical Products",
+      "slug": "nvent-electrical-products-578",
+      "ats": "Workday",
+      "portal_url": "https://nvent.wd5.myworkdayjobs.com",
+      "portal_host": "nvent.wd5.myworkdayjobs.com",
+      "open_roles": 47,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Mumbai",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/nvent-electrical-products-578"
+    },
+    {
       "name": "Veradigm",
       "slug": "veradigm-30712",
       "ats": "Workday",
@@ -2629,18 +2641,6 @@
       "hubs": "Hyderabad, Bengaluru",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/aveva-solutions-india-142"
-    },
-    {
-      "name": "Saks OFF 5TH",
-      "slug": "saks-off-5th-30713",
-      "ats": "Workday",
-      "portal_url": "https://mywdhr.wd1.myworkdayjobs.com",
-      "portal_host": "mywdhr.wd1.myworkdayjobs.com",
-      "open_roles": 46,
-      "stated_pay": false,
-      "hubs": "Bengaluru",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/saks-off-5th-30713"
     },
     {
       "name": "Duck Creek",
@@ -2799,18 +2799,6 @@
       "tivrin_url": "https://tivrin.com/companies/ensemble-health-partners-india-601"
     },
     {
-      "name": "HSBC",
-      "slug": "hsbc-14636",
-      "ats": "Custom Portal",
-      "portal_url": "https://portal.careers.hsbc.com",
-      "portal_host": "portal.careers.hsbc.com",
-      "open_roles": 43,
-      "stated_pay": false,
-      "hubs": "Mumbai, Bengaluru",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/hsbc-14636"
-    },
-    {
       "name": "Danisco",
       "slug": "danisco-597",
       "ats": "Workday",
@@ -2847,18 +2835,6 @@
       "tivrin_url": "https://tivrin.com/companies/applyboard-186"
     },
     {
-      "name": "AstraZeneca",
-      "slug": "astrazeneca-96",
-      "ats": "Workday",
-      "portal_url": "https://astrazeneca.wd3.myworkdayjobs.com",
-      "portal_host": "astrazeneca.wd3.myworkdayjobs.com",
-      "open_roles": 41,
-      "stated_pay": false,
-      "hubs": "Chennai, Mumbai",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/astrazeneca-96"
-    },
-    {
       "name": "F5 Networks Innovation SEZ Private Limited (India)",
       "slug": "f5-networks-innovation-sez-private-limited-india-644",
       "ats": "Workday",
@@ -2893,6 +2869,18 @@
       "hubs": "Amber, Bengaluru",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/cloudflare-464"
+    },
+    {
+      "name": "HighRadius",
+      "slug": "highradius-28829",
+      "ats": "Greenhouse",
+      "portal_url": "https://boards.greenhouse.io/highradius",
+      "portal_host": "boards.greenhouse.io",
+      "open_roles": 41,
+      "stated_pay": false,
+      "hubs": "Hyderabad, Secunderabad",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/highradius-28829"
     },
     {
       "name": "Databricks",
@@ -2953,18 +2941,6 @@
       "hubs": "Bengaluru, Gurugram",
       "region": "global-ats",
       "tivrin_url": "https://tivrin.com/companies/empower-global-business-services-203"
-    },
-    {
-      "name": "HighRadius",
-      "slug": "highradius-28829",
-      "ats": "Greenhouse",
-      "portal_url": "https://boards.greenhouse.io/highradius",
-      "portal_host": "boards.greenhouse.io",
-      "open_roles": 40,
-      "stated_pay": false,
-      "hubs": "Hyderabad, Secunderabad",
-      "region": "global-ats",
-      "tivrin_url": "https://tivrin.com/companies/highradius-28829"
     },
     {
       "name": "IQVIA",
@@ -3243,6 +3219,18 @@
       "tivrin_url": "https://tivrin.com/companies/aristocrat-technologies-india-p-l-634"
     },
     {
+      "name": "AstraZeneca",
+      "slug": "astrazeneca-96",
+      "ats": "Workday",
+      "portal_url": "https://astrazeneca.wd3.myworkdayjobs.com",
+      "portal_host": "astrazeneca.wd3.myworkdayjobs.com",
+      "open_roles": 31,
+      "stated_pay": false,
+      "hubs": "Chennai, Mumbai",
+      "region": "global-ats",
+      "tivrin_url": "https://tivrin.com/companies/astrazeneca-96"
+    },
+    {
       "name": "Insurity India",
       "slug": "insurity-india-397",
       "ats": "Greenhouse",
@@ -3387,18 +3375,6 @@
       "tivrin_url": "https://tivrin.com/companies/larsen-and-toubro-14467"
     },
     {
-      "name": "IBM",
-      "slug": "ibm-28779",
-      "ats": "Custom Portal",
-      "portal_url": "https://www-api.ibm.com",
-      "portal_host": "www-api.ibm.com",
-      "open_roles": 2367,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Kolkata",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/ibm-28779"
-    },
-    {
       "name": "Deloitte India",
       "slug": "deloitte-india-29080",
       "ats": "Custom Portal",
@@ -3445,6 +3421,18 @@
       "hubs": "Mumbai, Bengaluru",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/idfc-first-bank-29059"
+    },
+    {
+      "name": "Amazon",
+      "slug": "amazon-28778",
+      "ats": "Custom Portal",
+      "portal_url": "https://www.amazon.jobs",
+      "portal_host": "www.amazon.jobs",
+      "open_roles": 1453,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Hyderabad",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/amazon-28778"
     },
     {
       "name": "Fortis Career",
@@ -3500,7 +3488,7 @@
       "ats": "Custom Portal",
       "portal_url": "https://career.hrone.cloud",
       "portal_host": "career.hrone.cloud",
-      "open_roles": 1167,
+      "open_roles": 1171,
       "stated_pay": true,
       "hubs": "Odisha, Navi Mumbai",
       "region": "enterprise-apac",
@@ -3541,18 +3529,6 @@
       "hubs": "Hyderabad, Kolkata",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/tata-aia-life-insurance-14473"
-    },
-    {
-      "name": "Marriott International",
-      "slug": "marriott-international-14470",
-      "ats": "Oracle / Taleo",
-      "portal_url": "https://ejwl.fa.us2.oraclecloud.com",
-      "portal_host": "ejwl.fa.us2.oraclecloud.com",
-      "open_roles": 859,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Mumbai",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/marriott-international-14470"
     },
     {
       "name": "IHCL (Taj Hotels)",
@@ -3608,7 +3584,7 @@
       "ats": "Oracle / Taleo",
       "portal_url": "https://iabgcp.fa.ocs.oraclecloud.com",
       "portal_host": "iabgcp.fa.ocs.oraclecloud.com",
-      "open_roles": 704,
+      "open_roles": 707,
       "stated_pay": false,
       "hubs": "Maharashtra, Telangana",
       "region": "enterprise-apac",
@@ -3697,30 +3673,6 @@
       "hubs": "Bengaluru, Pune",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/xoriant-28782"
-    },
-    {
-      "name": "Accor",
-      "slug": "accor-2266",
-      "ats": "Custom Portal",
-      "portal_url": "https://careers.accor.com",
-      "portal_host": "careers.accor.com",
-      "open_roles": 575,
-      "stated_pay": false,
-      "hubs": "Mumbai, Chennai",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/accor-2266"
-    },
-    {
-      "name": "Marriott",
-      "slug": "marriott-34323",
-      "ats": "Custom Portal",
-      "portal_url": "https://careers.marriott.com",
-      "portal_host": "careers.marriott.com",
-      "open_roles": 569,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Mumbai",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/marriott-34323"
     },
     {
       "name": "Birlasoft",
@@ -3903,6 +3855,18 @@
       "tivrin_url": "https://tivrin.com/companies/dhl-group-14615"
     },
     {
+      "name": "Hilton",
+      "slug": "hilton-28783",
+      "ats": "Oracle / Taleo",
+      "portal_url": "https://efet.fa.us2.oraclecloud.com",
+      "portal_host": "efet.fa.us2.oraclecloud.com",
+      "open_roles": 328,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Gurugram",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/hilton-28783"
+    },
+    {
       "name": "Apollo Hospitals",
       "slug": "apollo-hospitals-14612",
       "ats": "Custom Portal",
@@ -3927,12 +3891,24 @@
       "tivrin_url": "https://tivrin.com/companies/oracle-14575"
     },
     {
+      "name": "Marriott",
+      "slug": "marriott-34323",
+      "ats": "Custom Portal",
+      "portal_url": "https://careers.marriott.com",
+      "portal_host": "careers.marriott.com",
+      "open_roles": 315,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Goa",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/marriott-34323"
+    },
+    {
       "name": "eClerx",
       "slug": "eclerx-28785",
       "ats": "Oracle / Taleo",
       "portal_url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com",
       "portal_host": "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com",
-      "open_roles": 306,
+      "open_roles": 308,
       "stated_pay": false,
       "hubs": "Mumbai, Pune",
       "region": "enterprise-apac",
@@ -4035,18 +4011,6 @@
       "tivrin_url": "https://tivrin.com/companies/havas-29086"
     },
     {
-      "name": "Micron Technology",
-      "slug": "micron-technology-14572",
-      "ats": "Custom Portal",
-      "portal_url": "https://careers.micron.com",
-      "portal_host": "careers.micron.com",
-      "open_roles": 263,
-      "stated_pay": false,
-      "hubs": "Hyderabad, Gujarat",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/micron-technology-14572"
-    },
-    {
       "name": "Rightfit Resources OPC",
       "slug": "rightfit-resources-opc-pvt-ltd-2781",
       "ats": "Custom Portal",
@@ -4081,6 +4045,18 @@
       "hubs": "Bengaluru, Hyderabad",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/synopsys-incl-ansys-29191"
+    },
+    {
+      "name": "Micron Technology",
+      "slug": "micron-technology-14572",
+      "ats": "Custom Portal",
+      "portal_url": "https://careers.micron.com",
+      "portal_host": "careers.micron.com",
+      "open_roles": 248,
+      "stated_pay": false,
+      "hubs": "Hyderabad, Gujarat",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/micron-technology-14572"
     },
     {
       "name": "Grant Thornton INDUS",
@@ -4141,18 +4117,6 @@
       "hubs": "Chennai, Mumbai",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/yubi-3216"
-    },
-    {
-      "name": "TE Connectivity",
-      "slug": "te-connectivity-35111",
-      "ats": "Custom Portal",
-      "portal_url": "https://careers.te.com",
-      "portal_host": "careers.te.com",
-      "open_roles": 227,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Karnataka",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/te-connectivity-35111"
     },
     {
       "name": "Dalmia Bharat Group",
@@ -4227,6 +4191,18 @@
       "tivrin_url": "https://tivrin.com/companies/sr-expert-services-llp-12848"
     },
     {
+      "name": "Blog by Mentoria",
+      "slug": "blog-by-mentoria-218750",
+      "ats": "Custom Portal",
+      "portal_url": "https://blog.mentoria.com",
+      "portal_host": "blog.mentoria.com",
+      "open_roles": 208,
+      "stated_pay": true,
+      "hubs": "Global / Multi-Hub",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/blog-by-mentoria-218750"
+    },
+    {
       "name": "Tech Sky Star",
       "slug": "tech-sky-star-104790",
       "ats": "Custom Portal",
@@ -4251,18 +4227,6 @@
       "tivrin_url": "https://tivrin.com/companies/google-28789"
     },
     {
-      "name": "Orange Business",
-      "slug": "orange-business-2548",
-      "ats": "Custom Portal",
-      "portal_url": "https://orange.jobs",
-      "portal_host": "orange.jobs",
-      "open_roles": 200,
-      "stated_pay": false,
-      "hubs": "Gurugram, Bengaluru",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/orange-business-2548"
-    },
-    {
       "name": "L&T Technology Services",
       "slug": "landt-technology-services-28573",
       "ats": "Custom Portal",
@@ -4275,6 +4239,18 @@
       "tivrin_url": "https://tivrin.com/companies/landt-technology-services-28573"
     },
     {
+      "name": "TE Connectivity",
+      "slug": "te-connectivity-35111",
+      "ats": "Custom Portal",
+      "portal_url": "https://careers.te.com",
+      "portal_host": "careers.te.com",
+      "open_roles": 197,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Karnataka",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/te-connectivity-35111"
+    },
+    {
       "name": "Infinite Computer Solutions",
       "slug": "infinite-computer-solutions-31126",
       "ats": "Enterprise ATS",
@@ -4285,6 +4261,18 @@
       "hubs": "Bengaluru, Noida",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/infinite-computer-solutions-31126"
+    },
+    {
+      "name": "Orange Business",
+      "slug": "orange-business-2548",
+      "ats": "Custom Portal",
+      "portal_url": "https://orange.jobs",
+      "portal_host": "orange.jobs",
+      "open_roles": 193,
+      "stated_pay": false,
+      "hubs": "Gurugram, Bengaluru",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/orange-business-2548"
     },
     {
       "name": "Tata Technologies",
@@ -4467,18 +4455,6 @@
       "tivrin_url": "https://tivrin.com/companies/nokia-28800"
     },
     {
-      "name": "Standard Chartered",
-      "slug": "standard-chartered-14623",
-      "ats": "Custom Portal",
-      "portal_url": "https://jobs.standardchartered.com",
-      "portal_host": "jobs.standardchartered.com",
-      "open_roles": 152,
-      "stated_pay": false,
-      "hubs": "Bengaluru, Chennai",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/standard-chartered-14623"
-    },
-    {
       "name": "AgileEngine",
       "slug": "agileengine-11881",
       "ats": "Custom Portal",
@@ -4515,6 +4491,18 @@
       "tivrin_url": "https://tivrin.com/companies/v-support-solutions-9280"
     },
     {
+      "name": "Standard Chartered",
+      "slug": "standard-chartered-14623",
+      "ats": "Custom Portal",
+      "portal_url": "https://jobs.standardchartered.com",
+      "portal_host": "jobs.standardchartered.com",
+      "open_roles": 142,
+      "stated_pay": false,
+      "hubs": "Bengaluru, Chennai",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/standard-chartered-14623"
+    },
+    {
       "name": "NetApp",
       "slug": "netapp-28812",
       "ats": "Custom Portal",
@@ -4525,6 +4513,18 @@
       "hubs": "Bengaluru, Hyderabad",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/netapp-28812"
+    },
+    {
+      "name": "NIIT Foundation",
+      "slug": "niit-foundation-33794",
+      "ats": "Custom Portal",
+      "portal_url": "https://niitfoundation.zohorecruit.in",
+      "portal_host": "niitfoundation.zohorecruit.in",
+      "open_roles": 141,
+      "stated_pay": true,
+      "hubs": "Mumbai, Bengaluru",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/niit-foundation-33794"
     },
     {
       "name": "Novartis ACC",
@@ -4573,18 +4573,6 @@
       "hubs": "Pune, Maharashtra",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/bny-28798"
-    },
-    {
-      "name": "IHG Career",
-      "slug": "ihg-career-34079",
-      "ats": "Oracle / Taleo",
-      "portal_url": "https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com",
-      "portal_host": "fa-evax-saasfaprod1.fa.ocs.oraclecloud.com",
-      "open_roles": 134,
-      "stated_pay": false,
-      "hubs": "Gurugram, Bengaluru",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/ihg-career-34079"
     },
     {
       "name": "Microsoft",
@@ -4683,18 +4671,6 @@
       "tivrin_url": "https://tivrin.com/companies/flight-centre-travel-group-34534"
     },
     {
-      "name": "NIIT Foundation",
-      "slug": "niit-foundation-33794",
-      "ats": "Custom Portal",
-      "portal_url": "https://niitfoundation.zohorecruit.in",
-      "portal_host": "niitfoundation.zohorecruit.in",
-      "open_roles": 127,
-      "stated_pay": true,
-      "hubs": "Mumbai, Bengaluru",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/niit-foundation-33794"
-    },
-    {
       "name": "Black & Veatch",
       "slug": "black-and-veatch-33666",
       "ats": "Custom Portal",
@@ -4705,6 +4681,18 @@
       "hubs": "Mumbai, Pune",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/black-and-veatch-33666"
+    },
+    {
+      "name": "Kosmik Technologies",
+      "slug": "kosmik-technologies-166698",
+      "ats": "Custom Portal",
+      "portal_url": "https://www.kosmiktechnologies.com",
+      "portal_host": "www.kosmiktechnologies.com",
+      "open_roles": 127,
+      "stated_pay": false,
+      "hubs": "Hyderabad, Chennai",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/kosmik-technologies-166698"
     },
     {
       "name": "Infineon",
@@ -4741,6 +4729,18 @@
       "hubs": "Chennai…",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/satyam-venture-engineering-services-satven-166293"
+    },
+    {
+      "name": "IHG Career",
+      "slug": "ihg-career-34079",
+      "ats": "Oracle / Taleo",
+      "portal_url": "https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com",
+      "portal_host": "fa-evax-saasfaprod1.fa.ocs.oraclecloud.com",
+      "open_roles": 123,
+      "stated_pay": false,
+      "hubs": "Gurugram, Bengaluru",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/ihg-career-34079"
     },
     {
       "name": "Bunge",
@@ -4789,18 +4789,6 @@
       "hubs": "Bengaluru, Hyderabad",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/elfonze-21244"
-    },
-    {
-      "name": "Kosmik Technologies",
-      "slug": "kosmik-technologies-166698",
-      "ats": "Custom Portal",
-      "portal_url": "https://www.kosmiktechnologies.com",
-      "portal_host": "www.kosmiktechnologies.com",
-      "open_roles": 123,
-      "stated_pay": false,
-      "hubs": "Hyderabad, Chennai",
-      "region": "enterprise-apac",
-      "tivrin_url": "https://tivrin.com/companies/kosmik-technologies-166698"
     },
     {
       "name": "Sperton Global AS",
@@ -6625,6 +6613,18 @@
       "hubs": "Delhi, Bengaluru",
       "region": "enterprise-apac",
       "tivrin_url": "https://tivrin.com/companies/sita-31142"
+    },
+    {
+      "name": "HSBC",
+      "slug": "hsbc-14636",
+      "ats": "Custom Portal",
+      "portal_url": "https://portal.careers.hsbc.com",
+      "portal_host": "portal.careers.hsbc.com",
+      "open_roles": 43,
+      "stated_pay": false,
+      "hubs": "Mumbai, Bengaluru",
+      "region": "enterprise-apac",
+      "tivrin_url": "https://tivrin.com/companies/hsbc-14636"
     },
     {
       "name": "YouthNet",
